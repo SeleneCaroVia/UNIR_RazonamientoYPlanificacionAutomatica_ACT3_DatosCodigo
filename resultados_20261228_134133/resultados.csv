@@ -1,0 +1,101 @@
+planificador,instancia,ejecucion,semilla,estado_planificador,plan_encontrado,tiempo_s,memoria_mb,codigo_salida,makespan,longitud,val_resultado,val_motivo,val_detalle,valor_metrica,data_stored,resuelto
+LPG-td,1,1,1,plan_encontrado,1,0.062,127.12,0,300.553,10,valido,,,300.553,626.0,1
+LPG-td,1,2,2,plan_encontrado,1,0.042,127.12,0,216.2827,9,valido,,,216.2827,626.0,1
+LPG-td,1,3,3,plan_encontrado,1,0.052,127.12,0,251.223,10,valido,,,251.223,626.0,1
+LPG-td,1,4,4,plan_encontrado,1,0.052,127.12,0,205.2827,9,valido,,,205.2827,626.0,1
+LPG-td,1,5,5,plan_encontrado,1,0.052,127.12,0,265.383,10,valido,,,265.383,626.0,1
+LPG-td,1,6,6,plan_encontrado,1,0.052,127.12,0,166.0107,9,valido,,,166.0107,626.0,1
+LPG-td,1,7,7,plan_encontrado,1,0.042,127.12,0,160.461,10,valido,,,160.461,626.0,1
+LPG-td,1,8,8,plan_encontrado,1,0.042,127.12,0,216.2827,9,valido,,,216.2827,626.0,1
+LPG-td,1,9,9,plan_encontrado,1,0.052,127.12,0,201.1908,9,valido,,,201.1908,626.0,1
+LPG-td,1,10,10,plan_encontrado,1,0.042,127.12,0,201.1908,9,valido,,,201.1908,626.0,1
+LPG-td,8,1,1,plan_encontrado,1,0.052,130.18,0,258.7772,27,valido,,,258.7772,1543.0,1
+LPG-td,8,2,2,plan_encontrado,1,0.052,130.18,0,186.3955,26,valido,,,186.3955,1543.0,1
+LPG-td,8,3,3,plan_encontrado,1,0.051,130.18,0,214.2707,30,valido,,,214.2707,1543.0,1
+LPG-td,8,4,4,plan_encontrado,1,0.051,130.18,0,209.0217,35,valido,,,209.0217,1543.0,1
+LPG-td,8,5,5,plan_encontrado,1,0.052,130.18,0,213.668,30,valido,,,213.668,1543.0,1
+LPG-td,8,6,6,plan_encontrado,1,0.052,129.96,0,368.152,27,valido,,,368.152,1543.0,1
+LPG-td,8,7,7,plan_encontrado,1,0.052,130.18,0,205.3065,30,valido,,,205.3065,1543.0,1
+LPG-td,8,8,8,plan_encontrado,1,0.052,130.18,0,175.282,33,valido,,,175.282,1543.0,1
+LPG-td,8,9,9,plan_encontrado,1,0.052,130.18,0,377.1974,32,valido,,,377.1974,1543.0,1
+LPG-td,8,10,10,plan_encontrado,1,0.052,130.18,0,370.3947,30,valido,,,370.3947,1543.0,1
+LPG-td,13,1,1,plan_encontrado,1,0.072,141.77,0,576.0059,65,valido,,,576.0059,1251.0,1
+LPG-td,13,2,2,plan_encontrado,1,0.072,141.97,0,460.0007,64,valido,,,460.0007,1251.0,1
+LPG-td,13,3,3,plan_encontrado,1,0.073,141.97,0,705.9181,63,valido,,,705.9181,1251.0,1
+LPG-td,13,4,4,plan_encontrado,1,0.082,141.96,0,977.0277,64,valido,,,977.0277,1251.0,1
+LPG-td,13,5,5,plan_encontrado,1,0.072,141.75,0,556.6659,62,valido,,,556.6659,1251.0,1
+LPG-td,13,6,6,plan_encontrado,1,0.072,142.19,0,523.6412,69,valido,,,523.6412,1251.0,1
+LPG-td,13,7,7,plan_encontrado,1,0.082,141.96,0,801.7217,64,valido,,,801.7217,1251.0,1
+LPG-td,13,8,8,plan_encontrado,1,0.083,141.75,0,768.2413,59,valido,,,768.2413,1251.0,1
+LPG-td,13,9,9,plan_encontrado,1,0.082,141.96,0,554.3384,65,valido,,,554.3384,1251.0,1
+LPG-td,13,10,10,plan_encontrado,1,0.072,142.18,0,641.4366,66,valido,,,641.4366,1251.0,1
+LPG-td,17,1,1,plan_encontrado,1,0.093,151.05,0,316.9249,51,valido,,,316.9249,2083.0,1
+LPG-td,17,2,2,plan_encontrado,1,0.092,151.05,0,398.4739,50,valido,,,398.4739,2083.0,1
+LPG-td,17,3,3,plan_encontrado,1,0.092,151.05,0,465.3657,49,valido,,,465.3657,2083.0,1
+LPG-td,17,4,4,plan_encontrado,1,0.093,151.27,0,391.5476,54,valido,,,391.5476,2083.0,1
+LPG-td,17,5,5,plan_encontrado,1,0.082,150.83,0,456.0156,49,valido,,,456.0156,2083.0,1
+LPG-td,17,6,6,plan_encontrado,1,0.082,151.05,0,552.6854,50,valido,,,552.6854,2083.0,1
+LPG-td,17,7,7,plan_encontrado,1,0.082,150.83,0,333.0149,49,valido,,,333.0149,2083.0,1
+LPG-td,17,8,8,plan_encontrado,1,0.083,151.18,0,361.6839,52,valido,,,361.6839,2083.0,1
+LPG-td,17,9,9,plan_encontrado,1,0.082,151.05,0,410.1847,50,valido,,,410.1847,2083.0,1
+LPG-td,17,10,10,plan_encontrado,1,0.082,151.14,0,522.2429,53,valido,,,522.2429,2083.0,1
+LPG-td,20,1,1,plan_encontrado,1,0.468,152.9,0,606.0788,125,valido,,,606.0788,4108.0,1
+LPG-td,20,2,2,plan_encontrado,1,0.367,154.37,0,1012.2717,161,valido,,,1012.2717,4108.0,1
+LPG-td,20,3,3,plan_encontrado,1,0.153,149.13,0,635.2905,116,valido,,,635.2905,4108.0,1
+LPG-td,20,4,4,plan_encontrado,1,0.143,149.13,0,972.2505,120,valido,,,972.2505,4108.0,1
+LPG-td,20,5,5,plan_encontrado,1,0.103,147.38,0,600.1266,105,valido,,,600.1266,4108.0,1
+LPG-td,20,6,6,plan_encontrado,1,0.224,151.54,0,856.0305,139,valido,,,856.0305,4108.0,1
+LPG-td,20,7,7,plan_encontrado,1,0.173,149.79,0,999.4886,132,valido,,,999.4886,4108.0,1
+LPG-td,20,8,8,plan_encontrado,1,0.214,148.7,0,436.688,112,valido,,,436.688,4108.0,1
+LPG-td,20,9,9,plan_encontrado,1,0.365,152.64,0,529.9539,108,valido,,,529.9539,4108.0,1
+LPG-td,20,10,10,plan_encontrado,1,0.336,152.41,0,1067.85,143,valido,,,1067.85,4108.0,1
+COLIN,1,1,,plan_encontrado,1,0.043,10.56,0,129.596,11,valido,,,129.596,626.0,1
+COLIN,1,2,,plan_encontrado,1,0.034,10.56,0,129.596,11,valido,,,129.596,626.0,1
+COLIN,1,3,,plan_encontrado,1,0.047,10.56,0,129.596,11,valido,,,129.596,626.0,1
+COLIN,1,4,,plan_encontrado,1,0.033,10.56,0,129.596,11,valido,,,129.596,626.0,1
+COLIN,1,5,,plan_encontrado,1,0.034,10.56,0,129.596,11,valido,,,129.596,626.0,1
+COLIN,1,6,,plan_encontrado,1,0.033,10.56,0,129.596,11,valido,,,129.596,626.0,1
+COLIN,1,7,,plan_encontrado,1,0.034,10.56,0,129.596,11,valido,,,129.596,626.0,1
+COLIN,1,8,,plan_encontrado,1,0.034,10.56,0,129.596,11,valido,,,129.596,626.0,1
+COLIN,1,9,,plan_encontrado,1,0.033,10.56,0,129.596,11,valido,,,129.596,626.0,1
+COLIN,1,10,,plan_encontrado,1,0.034,10.56,0,129.596,11,valido,,,129.596,626.0,1
+COLIN,8,1,,plan_encontrado,1,0.267,15.61,0,167.939,36,valido,,,167.939,1543.0,1
+COLIN,8,2,,plan_encontrado,1,0.266,15.36,0,167.939,36,valido,,,167.939,1543.0,1
+COLIN,8,3,,plan_encontrado,1,0.267,15.62,0,167.939,36,valido,,,167.939,1543.0,1
+COLIN,8,4,,plan_encontrado,1,0.259,15.64,0,167.939,36,valido,,,167.939,1543.0,1
+COLIN,8,5,,plan_encontrado,1,0.257,15.23,0,167.939,36,valido,,,167.939,1543.0,1
+COLIN,8,6,,plan_encontrado,1,0.257,15.5,0,167.939,36,valido,,,167.939,1543.0,1
+COLIN,8,7,,plan_encontrado,1,0.256,15.39,0,167.939,36,valido,,,167.939,1543.0,1
+COLIN,8,8,,plan_encontrado,1,0.267,15.4,0,167.939,36,valido,,,167.939,1543.0,1
+COLIN,8,9,,plan_encontrado,1,0.266,15.62,0,167.939,36,valido,,,167.939,1543.0,1
+COLIN,8,10,,plan_encontrado,1,0.257,15.32,0,167.939,36,valido,,,167.939,1543.0,1
+COLIN,13,1,,plan_encontrado,1,12.348,82.85,0,462.792,121,valido,,,462.792,1251.0,1
+COLIN,13,2,,plan_encontrado,1,12.293,82.9,0,462.792,121,valido,,,462.792,1251.0,1
+COLIN,13,3,,plan_encontrado,1,12.317,83.12,0,462.792,121,valido,,,462.792,1251.0,1
+COLIN,13,4,,plan_encontrado,1,12.892,82.95,0,462.792,121,valido,,,462.792,1251.0,1
+COLIN,13,5,,plan_encontrado,1,12.78,83.04,0,462.792,121,valido,,,462.792,1251.0,1
+COLIN,13,6,,plan_encontrado,1,12.647,83.24,0,462.792,121,valido,,,462.792,1251.0,1
+COLIN,13,7,,plan_encontrado,1,12.826,82.91,0,462.792,121,valido,,,462.792,1251.0,1
+COLIN,13,8,,plan_encontrado,1,11.801,82.92,0,462.792,121,valido,,,462.792,1251.0,1
+COLIN,13,9,,plan_encontrado,1,11.847,83.27,0,462.792,121,valido,,,462.792,1251.0,1
+COLIN,13,10,,plan_encontrado,1,11.785,82.87,0,462.792,121,valido,,,462.792,1251.0,1
+COLIN,17,1,,plan_encontrado,1,7.835,54.82,0,275.164,83,invalido,precondicion_no_satisfecha,(calibrate satellite1 instrument2 groundstation0) - start has an unsatisfied precondition at time 16.185 Failed duration constraint: Set the duration to 1.2 (Set (pointing satellite1 groundstation0) to true),,,0
+COLIN,17,2,,plan_encontrado,1,7.809,54.94,0,275.164,83,invalido,precondicion_no_satisfecha,(calibrate satellite1 instrument2 groundstation0) - start has an unsatisfied precondition at time 16.185 Failed duration constraint: Set the duration to 1.2 (Set (pointing satellite1 groundstation0) to true),,,0
+COLIN,17,3,,plan_encontrado,1,7.792,54.93,0,275.164,83,invalido,precondicion_no_satisfecha,(calibrate satellite1 instrument2 groundstation0) - start has an unsatisfied precondition at time 16.185 Failed duration constraint: Set the duration to 1.2 (Set (pointing satellite1 groundstation0) to true),,,0
+COLIN,17,4,,plan_encontrado,1,7.8,54.8,0,275.164,83,invalido,precondicion_no_satisfecha,(calibrate satellite1 instrument2 groundstation0) - start has an unsatisfied precondition at time 16.185 Failed duration constraint: Set the duration to 1.2 (Set (pointing satellite1 groundstation0) to true),,,0
+COLIN,17,5,,plan_encontrado,1,7.854,54.93,0,275.164,83,invalido,precondicion_no_satisfecha,(calibrate satellite1 instrument2 groundstation0) - start has an unsatisfied precondition at time 16.185 Failed duration constraint: Set the duration to 1.2 (Set (pointing satellite1 groundstation0) to true),,,0
+COLIN,17,6,,plan_encontrado,1,8.028,54.89,0,275.164,83,invalido,precondicion_no_satisfecha,(calibrate satellite1 instrument2 groundstation0) - start has an unsatisfied precondition at time 16.185 Failed duration constraint: Set the duration to 1.2 (Set (pointing satellite1 groundstation0) to true),,,0
+COLIN,17,7,,plan_encontrado,1,7.938,54.88,0,275.164,83,invalido,precondicion_no_satisfecha,(calibrate satellite1 instrument2 groundstation0) - start has an unsatisfied precondition at time 16.185 Failed duration constraint: Set the duration to 1.2 (Set (pointing satellite1 groundstation0) to true),,,0
+COLIN,17,8,,plan_encontrado,1,7.833,54.96,0,275.164,83,invalido,precondicion_no_satisfecha,(calibrate satellite1 instrument2 groundstation0) - start has an unsatisfied precondition at time 16.185 Failed duration constraint: Set the duration to 1.2 (Set (pointing satellite1 groundstation0) to true),,,0
+COLIN,17,9,,plan_encontrado,1,7.834,54.98,0,275.164,83,invalido,precondicion_no_satisfecha,(calibrate satellite1 instrument2 groundstation0) - start has an unsatisfied precondition at time 16.185 Failed duration constraint: Set the duration to 1.2 (Set (pointing satellite1 groundstation0) to true),,,0
+COLIN,17,10,,plan_encontrado,1,7.817,54.8,0,275.164,83,invalido,precondicion_no_satisfecha,(calibrate satellite1 instrument2 groundstation0) - start has an unsatisfied precondition at time 16.185 Failed duration constraint: Set the duration to 1.2 (Set (pointing satellite1 groundstation0) to true),,,0
+COLIN,20,1,,plan_encontrado,1,161.4,1554.2,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
+COLIN,20,2,,plan_encontrado,1,167.305,1554.51,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
+COLIN,20,3,,plan_encontrado,1,165.954,1554.48,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
+COLIN,20,4,,plan_encontrado,1,163.744,1554.19,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
+COLIN,20,5,,plan_encontrado,1,163.511,1554.17,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
+COLIN,20,6,,plan_encontrado,1,161.96,1554.02,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
+COLIN,20,7,,plan_encontrado,1,162.074,1553.6,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
+COLIN,20,8,,plan_encontrado,1,175.338,1554.5,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
+COLIN,20,9,,plan_encontrado,1,192.977,1554.3,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
+COLIN,20,10,,plan_encontrado,1,209.965,1554.2,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0

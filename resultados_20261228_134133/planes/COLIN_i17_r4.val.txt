@@ -1,0 +1,1054 @@
+Type-checking turn_to
+...action passes type checking.
+Type-checking switch_on
+...action passes type checking.
+Type-checking switch_off
+...action passes type checking.
+Type-checking calibrate
+...action passes type checking.
+Type-checking take_image
+...action passes type checking.
+Checking plan: plan_val.txt
+Plan to validate:
+
+Plan size: 163
+0:
+(switch_on instrument9 satellite4) - start
+ 
+0.001:
+Invariant for (switch_on instrument9 satellite4)
+ 
+0.001:
+(switch_on instrument2 satellite1) - start
+ 
+0.002:
+Invariant for (switch_on instrument9 satellite4)
+Invariant for (switch_on instrument2 satellite1)
+ 
+0.002:
+(turn_to satellite4 star8 star22) - start
+ 
+1.91:
+Invariant for (switch_on instrument9 satellite4)
+Invariant for (switch_on instrument2 satellite1)
+Invariant for (turn_to satellite4 star8 star22)
+ 
+1.91:
+(turn_to satellite4 star8 star22) - end
+ 
+1.911:
+Invariant for (switch_on instrument9 satellite4)
+Invariant for (switch_on instrument2 satellite1)
+ 
+1.911:
+(turn_to satellite4 star1 star8) - start
+ 
+2:
+Invariant for (switch_on instrument9 satellite4)
+Invariant for (switch_on instrument2 satellite1)
+Invariant for (turn_to satellite4 star1 star8)
+ 
+2:
+(switch_on instrument9 satellite4) - end
+ 
+2.001:
+Invariant for (switch_on instrument2 satellite1)
+Invariant for (turn_to satellite4 star1 star8)
+ 
+2.001:
+(switch_on instrument2 satellite1) - end
+ 
+5.871:
+Invariant for (turn_to satellite4 star1 star8)
+ 
+5.871:
+(turn_to satellite4 star1 star8) - end
+ 
+5.872:
+(calibrate satellite4 instrument9 star1) - start
+ 
+5.873:
+Invariant for (calibrate satellite4 instrument9 star1)
+ 
+5.873:
+(turn_to satellite3 planet12 star21) - start
+ 
+9.175:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite3 planet12 star21)
+ 
+9.175:
+(turn_to satellite3 planet12 star21) - end
+ 
+9.176:
+Invariant for (calibrate satellite4 instrument9 star1)
+ 
+9.176:
+(turn_to satellite3 phenomenon17 planet12) - start
+ 
+9.177:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite3 phenomenon17 planet12)
+ 
+9.177:
+(turn_to satellite8 star22 phenomenon23) - start
+ 
+10.352:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite3 phenomenon17 planet12)
+Invariant for (turn_to satellite8 star22 phenomenon23)
+ 
+10.352:
+(turn_to satellite3 phenomenon17 planet12) - end
+ 
+10.539:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite8 star22 phenomenon23)
+ 
+10.539:
+(turn_to satellite8 star22 phenomenon23) - end
+ 
+10.54:
+Invariant for (calibrate satellite4 instrument9 star1)
+ 
+10.54:
+(turn_to satellite8 planet13 star22) - start
+ 
+11.255:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite8 planet13 star22)
+ 
+11.255:
+(turn_to satellite8 planet13 star22) - end
+ 
+11.256:
+Invariant for (calibrate satellite4 instrument9 star1)
+ 
+11.256:
+(turn_to satellite8 planet16 planet13) - start
+ 
+11.257:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite8 planet16 planet13)
+ 
+11.257:
+(turn_to satellite3 planet6 phenomenon17) - start
+ 
+11.258:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite3 planet6 phenomenon17)
+ 
+11.258:
+(switch_on instrument16 satellite8) - start
+ 
+11.259:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite3 planet6 phenomenon17)
+Invariant for (switch_on instrument16 satellite8)
+ 
+11.259:
+(switch_on instrument8 satellite3) - start
+ 
+11.26:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite3 planet6 phenomenon17)
+Invariant for (switch_on instrument16 satellite8)
+Invariant for (switch_on instrument8 satellite3)
+ 
+11.26:
+(turn_to satellite4 planet5 star1) - start
+ 
+13.258:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite3 planet6 phenomenon17)
+Invariant for (switch_on instrument16 satellite8)
+Invariant for (switch_on instrument8 satellite3)
+Invariant for (turn_to satellite4 planet5 star1)
+ 
+13.258:
+(switch_on instrument16 satellite8) - end
+ 
+13.259:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite3 planet6 phenomenon17)
+Invariant for (switch_on instrument8 satellite3)
+Invariant for (turn_to satellite4 planet5 star1)
+ 
+13.259:
+(switch_on instrument8 satellite3) - end
+ 
+13.382:
+Invariant for (calibrate satellite4 instrument9 star1)
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite3 planet6 phenomenon17)
+Invariant for (turn_to satellite4 planet5 star1)
+ 
+13.382:
+(calibrate satellite4 instrument9 star1) - end
+ 
+15.984:
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite3 planet6 phenomenon17)
+Invariant for (turn_to satellite4 planet5 star1)
+ 
+15.984:
+(turn_to satellite4 planet5 star1) - end
+ 
+15.985:
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite3 planet6 phenomenon17)
+ 
+15.985:
+(turn_to satellite4 phenomenon20 planet5) - start
+ 
+15.986:
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite3 planet6 phenomenon17)
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+ 
+15.986:
+(turn_to satellite1 groundstation0 planet5) - start
+ 
+16.185:
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite3 planet6 phenomenon17)
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+Invariant for (turn_to satellite1 groundstation0 planet5)
+ 
+16.185:
+(calibrate satellite1 instrument2 groundstation0) - start
+(turn_to satellite1 groundstation0 planet5) - end
+ 
+16.426:
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite3 planet6 phenomenon17)
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+Invariant for (calibrate satellite1 instrument2 groundstation0)
+ 
+16.426:
+(turn_to satellite3 planet6 phenomenon17) - end
+ 
+16.59:
+Invariant for (turn_to satellite8 planet16 planet13)
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+Invariant for (calibrate satellite1 instrument2 groundstation0)
+ 
+16.59:
+(turn_to satellite8 planet16 planet13) - end
+ 
+16.591:
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+Invariant for (calibrate satellite1 instrument2 groundstation0)
+ 
+16.591:
+(turn_to satellite8 star1 planet16) - start
+ 
+17.385:
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+Invariant for (calibrate satellite1 instrument2 groundstation0)
+Invariant for (turn_to satellite8 star1 planet16)
+ 
+17.385:
+(calibrate satellite1 instrument2 groundstation0) - end
+ 
+17.849:
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+Invariant for (turn_to satellite8 star1 planet16)
+ 
+17.849:
+(turn_to satellite8 star1 planet16) - end
+ 
+17.85:
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+ 
+17.85:
+(calibrate satellite8 instrument16 star1) - start
+ 
+17.851:
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+Invariant for (calibrate satellite8 instrument16 star1)
+ 
+17.851:
+(turn_to satellite3 star22 planet6) - start
+ 
+17.852:
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+Invariant for (calibrate satellite8 instrument16 star1)
+Invariant for (turn_to satellite3 star22 planet6)
+ 
+17.852:
+(turn_to satellite8 planet16 star1) - start
+ 
+19.11:
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+Invariant for (calibrate satellite8 instrument16 star1)
+Invariant for (turn_to satellite3 star22 planet6)
+Invariant for (turn_to satellite8 planet16 star1)
+ 
+19.11:
+(turn_to satellite8 planet16 star1) - end
+ 
+21.059:
+Invariant for (turn_to satellite4 phenomenon20 planet5)
+Invariant for (calibrate satellite8 instrument16 star1)
+Invariant for (turn_to satellite3 star22 planet6)
+ 
+21.059:
+(turn_to satellite4 phenomenon20 planet5) - end
+ 
+24.08:
+Invariant for (calibrate satellite8 instrument16 star1)
+Invariant for (turn_to satellite3 star22 planet6)
+ 
+24.08:
+(turn_to satellite3 star22 planet6) - end
+ 
+30.95:
+Invariant for (calibrate satellite8 instrument16 star1)
+ 
+30.95:
+(calibrate satellite8 instrument16 star1) - end
+ 
+30.951:
+(take_image satellite8 planet16 instrument16 infrared2) - start
+ 
+37.951:
+Invariant for (take_image satellite8 planet16 instrument16 infrared2)
+ 
+37.951:
+(take_image satellite8 planet16 instrument16 infrared2) - end
+ 
+37.952:
+(turn_to satellite1 planet5 groundstation0) - start
+ 
+38.151:
+Invariant for (turn_to satellite1 planet5 groundstation0)
+ 
+38.151:
+(turn_to satellite1 planet5 groundstation0) - end
+(take_image satellite1 planet5 instrument2 image0) - start
+ 
+45.151:
+Invariant for (take_image satellite1 planet5 instrument2 image0)
+ 
+45.151:
+(take_image satellite1 planet5 instrument2 image0) - end
+ 
+45.152:
+(turn_to satellite1 groundstation0 planet5) - start
+ 
+45.153:
+Invariant for (turn_to satellite1 groundstation0 planet5)
+ 
+45.153:
+(turn_to satellite8 phenomenon14 planet16) - start
+ 
+45.351:
+Invariant for (turn_to satellite1 groundstation0 planet5)
+Invariant for (turn_to satellite8 phenomenon14 planet16)
+ 
+45.351:
+(turn_to satellite1 groundstation0 planet5) - end
+ 
+48.056:
+Invariant for (turn_to satellite8 phenomenon14 planet16)
+ 
+48.056:
+(turn_to satellite8 phenomenon14 planet16) - end
+ 
+48.057:
+(take_image satellite8 phenomenon14 instrument16 infrared2) - start
+ 
+55.057:
+Invariant for (take_image satellite8 phenomenon14 instrument16 infrared2)
+ 
+55.057:
+(take_image satellite8 phenomenon14 instrument16 infrared2) - end
+ 
+55.058:
+(turn_to satellite8 planet16 phenomenon14) - start
+ 
+55.059:
+Invariant for (turn_to satellite8 planet16 phenomenon14)
+ 
+55.059:
+(turn_to satellite1 groundstation4 groundstation0) - start
+ 
+55.104:
+Invariant for (turn_to satellite8 planet16 phenomenon14)
+Invariant for (turn_to satellite1 groundstation4 groundstation0)
+ 
+55.104:
+(turn_to satellite1 groundstation4 groundstation0) - end
+ 
+55.106:
+Invariant for (turn_to satellite8 planet16 phenomenon14)
+ 
+55.106:
+(turn_to satellite1 star10 groundstation4) - start
+ 
+57.961:
+Invariant for (turn_to satellite8 planet16 phenomenon14)
+Invariant for (turn_to satellite1 star10 groundstation4)
+ 
+57.961:
+(turn_to satellite8 planet16 phenomenon14) - end
+ 
+59.458:
+Invariant for (turn_to satellite1 star10 groundstation4)
+ 
+59.458:
+(turn_to satellite1 star10 groundstation4) - end
+ 
+59.459:
+(take_image satellite1 star10 instrument2 thermograph1) - start
+ 
+66.459:
+Invariant for (take_image satellite1 star10 instrument2 thermograph1)
+ 
+66.459:
+(take_image satellite1 star10 instrument2 thermograph1) - end
+ 
+66.46:
+(turn_to satellite1 planet12 star10) - start
+ 
+72.762:
+Invariant for (turn_to satellite1 planet12 star10)
+ 
+72.762:
+(turn_to satellite1 planet12 star10) - end
+ 
+72.763:
+(take_image satellite1 planet12 instrument2 thermograph1) - start
+ 
+79.763:
+Invariant for (take_image satellite1 planet12 instrument2 thermograph1)
+ 
+79.763:
+(take_image satellite1 planet12 instrument2 thermograph1) - end
+ 
+79.764:
+(turn_to satellite1 phenomenon17 planet12) - start
+ 
+80.94:
+Invariant for (turn_to satellite1 phenomenon17 planet12)
+ 
+80.94:
+(turn_to satellite1 phenomenon17 planet12) - end
+ 
+80.941:
+(take_image satellite1 phenomenon17 instrument2 thermograph1) - start
+ 
+87.941:
+Invariant for (take_image satellite1 phenomenon17 instrument2 thermograph1)
+ 
+87.941:
+(take_image satellite1 phenomenon17 instrument2 thermograph1) - end
+ 
+87.942:
+(turn_to satellite1 planet12 phenomenon17) - start
+ 
+89.118:
+Invariant for (turn_to satellite1 planet12 phenomenon17)
+ 
+89.118:
+(turn_to satellite1 planet12 phenomenon17) - end
+ 
+89.119:
+(turn_to satellite1 star21 planet12) - start
+ 
+92.421:
+Invariant for (turn_to satellite1 star21 planet12)
+ 
+92.421:
+(turn_to satellite1 star21 planet12) - end
+ 
+92.422:
+(take_image satellite1 star21 instrument2 thermograph1) - start
+ 
+99.422:
+Invariant for (take_image satellite1 star21 instrument2 thermograph1)
+ 
+99.422:
+(take_image satellite1 star21 instrument2 thermograph1) - end
+ 
+99.423:
+(turn_to satellite1 planet12 star21) - start
+ 
+102.725:
+Invariant for (turn_to satellite1 planet12 star21)
+ 
+102.725:
+(turn_to satellite1 planet12 star21) - end
+ 
+102.726:
+(turn_to satellite1 phenomenon17 planet12) - start
+ 
+103.902:
+Invariant for (turn_to satellite1 phenomenon17 planet12)
+ 
+103.902:
+(turn_to satellite1 phenomenon17 planet12) - end
+ 
+103.903:
+(turn_to satellite1 star18 phenomenon17) - start
+ 
+104.77:
+Invariant for (turn_to satellite1 star18 phenomenon17)
+ 
+104.77:
+(turn_to satellite1 phenomenon19 star18) - start
+(turn_to satellite1 star18 phenomenon17) - end
+ 
+105.148:
+Invariant for (turn_to satellite1 phenomenon19 star18)
+ 
+105.148:
+(turn_to satellite1 phenomenon19 star18) - end
+ 
+105.149:
+(turn_to satellite1 star22 phenomenon19) - start
+ 
+105.15:
+Invariant for (turn_to satellite1 star22 phenomenon19)
+ 
+105.15:
+(turn_to satellite3 star8 star22) - start
+ 
+107.058:
+Invariant for (turn_to satellite1 star22 phenomenon19)
+Invariant for (turn_to satellite3 star8 star22)
+ 
+107.058:
+(turn_to satellite3 star8 star22) - end
+ 
+107.059:
+Invariant for (turn_to satellite1 star22 phenomenon19)
+ 
+107.059:
+(turn_to satellite3 groundstation4 star8) - start
+ 
+107.986:
+Invariant for (turn_to satellite1 star22 phenomenon19)
+Invariant for (turn_to satellite3 groundstation4 star8)
+ 
+107.986:
+(turn_to satellite1 star22 phenomenon19) - end
+ 
+110.24:
+Invariant for (turn_to satellite3 groundstation4 star8)
+ 
+110.24:
+(turn_to satellite3 groundstation4 star8) - end
+ 
+110.241:
+(calibrate satellite3 instrument8 groundstation4) - start
+ 
+110.242:
+Invariant for (calibrate satellite3 instrument8 groundstation4)
+ 
+110.242:
+(turn_to satellite3 planet7 groundstation4) - start
+ 
+113.119:
+Invariant for (calibrate satellite3 instrument8 groundstation4)
+Invariant for (turn_to satellite3 planet7 groundstation4)
+ 
+113.119:
+(turn_to satellite3 planet7 groundstation4) - end
+ 
+137.241:
+Invariant for (calibrate satellite3 instrument8 groundstation4)
+ 
+137.241:
+(calibrate satellite3 instrument8 groundstation4) - end
+ 
+137.242:
+(take_image satellite3 planet7 instrument8 image4) - start
+ 
+144.242:
+Invariant for (take_image satellite3 planet7 instrument8 image4)
+ 
+144.242:
+(take_image satellite3 planet7 instrument8 image4) - end
+ 
+144.243:
+(turn_to satellite3 groundstation4 planet7) - start
+ 
+147.12:
+Invariant for (turn_to satellite3 groundstation4 planet7)
+ 
+147.12:
+(turn_to satellite3 groundstation4 planet7) - end
+ 
+147.121:
+(turn_to satellite3 groundstation0 groundstation4) - start
+ 
+147.166:
+Invariant for (turn_to satellite3 groundstation0 groundstation4)
+ 
+147.166:
+(turn_to satellite3 groundstation0 groundstation4) - end
+ 
+147.168:
+(turn_to satellite3 phenomenon15 groundstation0) - start
+ 
+150.226:
+Invariant for (turn_to satellite3 phenomenon15 groundstation0)
+ 
+150.226:
+(turn_to satellite3 phenomenon15 groundstation0) - end
+ 
+150.227:
+(take_image satellite3 phenomenon15 instrument8 infrared2) - start
+ 
+157.227:
+Invariant for (take_image satellite3 phenomenon15 instrument8 infrared2)
+ 
+157.227:
+(take_image satellite3 phenomenon15 instrument8 infrared2) - end
+ 
+157.228:
+(turn_to satellite3 star8 phenomenon15) - start
+ 
+158.124:
+Invariant for (turn_to satellite3 star8 phenomenon15)
+ 
+158.124:
+(turn_to satellite3 star8 phenomenon15) - end
+ 
+158.125:
+(turn_to satellite3 star22 star8) - start
+ 
+160.033:
+Invariant for (turn_to satellite3 star22 star8)
+ 
+160.033:
+(turn_to satellite3 star22 star8) - end
+ 
+160.034:
+(take_image satellite3 star22 instrument8 image4) - start
+ 
+167.034:
+Invariant for (take_image satellite3 star22 instrument8 image4)
+ 
+167.034:
+(take_image satellite3 star22 instrument8 image4) - end
+ 
+167.035:
+(turn_to satellite3 phenomenon9 star22) - start
+ 
+169.223:
+Invariant for (turn_to satellite3 phenomenon9 star22)
+ 
+169.223:
+(turn_to satellite3 phenomenon9 star22) - end
+ 
+169.224:
+(take_image satellite3 phenomenon9 instrument8 image4) - start
+ 
+176.224:
+Invariant for (take_image satellite3 phenomenon9 instrument8 image4)
+ 
+176.224:
+(take_image satellite3 phenomenon9 instrument8 image4) - end
+ 
+176.225:
+(turn_to satellite3 star22 phenomenon9) - start
+ 
+178.413:
+Invariant for (turn_to satellite3 star22 phenomenon9)
+ 
+178.413:
+(turn_to satellite3 star22 phenomenon9) - end
+ 
+178.414:
+(turn_to satellite3 planet6 star22) - start
+ 
+184.643:
+Invariant for (turn_to satellite3 planet6 star22)
+ 
+184.643:
+(turn_to satellite3 planet6 star22) - end
+ 
+184.644:
+(take_image satellite3 planet6 instrument8 image4) - start
+ 
+191.644:
+Invariant for (take_image satellite3 planet6 instrument8 image4)
+ 
+191.644:
+(take_image satellite3 planet6 instrument8 image4) - end
+ 
+191.645:
+(turn_to satellite3 phenomenon17 planet6) - start
+ 
+196.814:
+Invariant for (turn_to satellite3 phenomenon17 planet6)
+ 
+196.814:
+(turn_to satellite3 phenomenon17 planet6) - end
+ 
+196.815:
+(turn_to satellite3 star18 phenomenon17) - start
+ 
+197.682:
+Invariant for (turn_to satellite3 star18 phenomenon17)
+ 
+197.682:
+(turn_to satellite3 star18 phenomenon17) - end
+ 
+197.683:
+(take_image satellite3 star18 instrument8 image4) - start
+ 
+204.683:
+Invariant for (take_image satellite3 star18 instrument8 image4)
+ 
+204.683:
+(take_image satellite3 star18 instrument8 image4) - end
+ 
+204.684:
+(turn_to satellite3 phenomenon19 star18) - start
+ 
+205.062:
+Invariant for (turn_to satellite3 phenomenon19 star18)
+ 
+205.062:
+(turn_to satellite3 phenomenon19 star18) - end
+ 
+205.063:
+(turn_to satellite3 groundstation0 phenomenon19) - start
+ 
+205.616:
+Invariant for (turn_to satellite3 groundstation0 phenomenon19)
+ 
+205.616:
+(turn_to satellite3 groundstation0 phenomenon19) - end
+ 
+205.617:
+(turn_to satellite3 groundstation2 groundstation0) - start
+ 
+208.058:
+Invariant for (turn_to satellite3 groundstation2 groundstation0)
+ 
+208.058:
+(turn_to satellite3 groundstation2 groundstation0) - end
+ 
+208.059:
+(turn_to satellite3 planet11 groundstation2) - start
+ 
+208.074:
+Invariant for (turn_to satellite3 planet11 groundstation2)
+ 
+208.074:
+(turn_to satellite3 planet11 groundstation2) - end
+ 
+208.075:
+(take_image satellite3 planet11 instrument8 image4) - start
+ 
+215.075:
+Invariant for (take_image satellite3 planet11 instrument8 image4)
+ 
+215.075:
+(take_image satellite3 planet11 instrument8 image4) - end
+ 
+215.076:
+(turn_to satellite4 phenomenon24 phenomenon20) - start
+ 
+223.979:
+Invariant for (turn_to satellite4 phenomenon24 phenomenon20)
+ 
+223.979:
+(turn_to satellite4 phenomenon24 phenomenon20) - end
+ 
+223.98:
+(take_image satellite4 phenomenon24 instrument9 infrared3) - start
+ 
+230.98:
+Invariant for (take_image satellite4 phenomenon24 instrument9 infrared3)
+ 
+230.98:
+(take_image satellite4 phenomenon24 instrument9 infrared3) - end
+ 
+230.981:
+(turn_to satellite4 phenomenon20 phenomenon24) - start
+ 
+239.884:
+Invariant for (turn_to satellite4 phenomenon20 phenomenon24)
+ 
+239.884:
+(turn_to satellite4 phenomenon20 phenomenon24) - end
+ 
+239.885:
+(turn_to satellite4 phenomenon15 phenomenon20) - start
+ 
+245.638:
+Invariant for (turn_to satellite4 phenomenon15 phenomenon20)
+ 
+245.638:
+(turn_to satellite4 phenomenon15 phenomenon20) - end
+ 
+245.639:
+(turn_to satellite4 star8 phenomenon15) - start
+ 
+246.535:
+Invariant for (turn_to satellite4 star8 phenomenon15)
+ 
+246.535:
+(turn_to satellite4 star8 phenomenon15) - end
+ 
+246.536:
+(turn_to satellite4 star22 star8) - start
+ 
+248.444:
+Invariant for (turn_to satellite4 star22 star8)
+ 
+248.444:
+(turn_to satellite4 star22 star8) - end
+ 
+248.445:
+(turn_to satellite4 planet13 star22) - start
+ 
+249.16:
+Invariant for (turn_to satellite4 planet13 star22)
+ 
+249.16:
+(turn_to satellite4 planet13 star22) - end
+ 
+249.161:
+(take_image satellite4 planet13 instrument9 infrared3) - start
+ 
+256.161:
+Invariant for (take_image satellite4 planet13 instrument9 infrared3)
+ 
+256.161:
+(take_image satellite4 planet13 instrument9 infrared3) - end
+ 
+256.162:
+(turn_to satellite4 star22 planet13) - start
+ 
+256.877:
+Invariant for (turn_to satellite4 star22 planet13)
+ 
+256.877:
+(turn_to satellite4 star22 planet13) - end
+ 
+256.878:
+(turn_to satellite4 phenomenon23 star22) - start
+ 
+258.24:
+Invariant for (turn_to satellite4 phenomenon23 star22)
+ 
+258.24:
+(turn_to satellite4 phenomenon23 star22) - end
+ 
+258.241:
+(take_image satellite4 phenomenon23 instrument9 infrared3) - start
+ 
+265.241:
+Invariant for (take_image satellite4 phenomenon23 instrument9 infrared3)
+ 
+265.241:
+(take_image satellite4 phenomenon23 instrument9 infrared3) - end
+ 
+265.242:
+(turn_to satellite4 star22 phenomenon23) - start
+ 
+266.604:
+Invariant for (turn_to satellite4 star22 phenomenon23)
+ 
+266.604:
+(turn_to satellite4 star22 phenomenon23) - end
+ 
+266.605:
+(turn_to satellite4 star8 star22) - start
+ 
+268.513:
+Invariant for (turn_to satellite4 star8 star22)
+ 
+268.513:
+(turn_to satellite4 star8 star22) - end
+ 
+268.514:
+(turn_to satellite4 phenomenon15 star8) - start
+ 
+269.41:
+Invariant for (turn_to satellite4 phenomenon15 star8)
+ 
+269.41:
+(turn_to satellite4 phenomenon15 star8) - end
+ 
+269.411:
+(turn_to satellite4 phenomenon20 phenomenon15) - start
+ 
+275.164:
+Invariant for (turn_to satellite4 phenomenon20 phenomenon15)
+ 
+275.164:
+(turn_to satellite4 phenomenon20 phenomenon15) - end
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 0)
+Deleting (calibrated instrument9)
+Deleting (power_avail satellite4)
+
+Checking next happening (time 0.001)
+
+Checking next happening (time 0.001)
+Deleting (calibrated instrument2)
+Deleting (power_avail satellite1)
+
+Checking next happening (time 0.002)
+
+Checking next happening (time 0.002)
+Deleting (pointing satellite4 star22)
+
+Checking next happening (time 1.91)
+
+Checking next happening (time 1.91)
+Adding (pointing satellite4 star8)
+
+Checking next happening (time 1.911)
+
+Checking next happening (time 1.911)
+Deleting (pointing satellite4 star8)
+
+Checking next happening (time 2)
+
+Checking next happening (time 2)
+Adding (power_on instrument9)
+
+Checking next happening (time 2.001)
+
+Checking next happening (time 2.001)
+Adding (power_on instrument2)
+
+Checking next happening (time 5.871)
+
+Checking next happening (time 5.871)
+Adding (pointing satellite4 star1)
+
+Checking next happening (time 5.872)
+
+Checking next happening (time 5.873)
+
+Checking next happening (time 5.873)
+Deleting (pointing satellite3 star21)
+
+Checking next happening (time 9.175)
+
+Checking next happening (time 9.175)
+Adding (pointing satellite3 planet12)
+
+Checking next happening (time 9.176)
+
+Checking next happening (time 9.176)
+Deleting (pointing satellite3 planet12)
+
+Checking next happening (time 9.177)
+
+Checking next happening (time 9.177)
+Deleting (pointing satellite8 phenomenon23)
+
+Checking next happening (time 10.352)
+
+Checking next happening (time 10.352)
+Adding (pointing satellite3 phenomenon17)
+
+Checking next happening (time 10.539)
+
+Checking next happening (time 10.539)
+Adding (pointing satellite8 star22)
+
+Checking next happening (time 10.54)
+
+Checking next happening (time 10.54)
+Deleting (pointing satellite8 star22)
+
+Checking next happening (time 11.255)
+
+Checking next happening (time 11.255)
+Adding (pointing satellite8 planet13)
+
+Checking next happening (time 11.256)
+
+Checking next happening (time 11.256)
+Deleting (pointing satellite8 planet13)
+
+Checking next happening (time 11.257)
+
+Checking next happening (time 11.257)
+Deleting (pointing satellite3 phenomenon17)
+
+Checking next happening (time 11.258)
+
+Checking next happening (time 11.258)
+Deleting (calibrated instrument16)
+Deleting (power_avail satellite8)
+
+Checking next happening (time 11.259)
+
+Checking next happening (time 11.259)
+Deleting (calibrated instrument8)
+Deleting (power_avail satellite3)
+
+Checking next happening (time 11.26)
+
+Checking next happening (time 11.26)
+Deleting (pointing satellite4 star1)
+
+Checking next happening (time 13.258)
+
+Checking next happening (time 13.258)
+Adding (power_on instrument16)
+
+Checking next happening (time 13.259)
+
+Checking next happening (time 13.259)
+Adding (power_on instrument8)
+
+Checking next happening (time 13.382)
+
+Checking next happening (time 13.382)
+Adding (calibrated instrument9)
+
+Checking next happening (time 15.984)
+
+Checking next happening (time 15.984)
+Adding (pointing satellite4 planet5)
+
+Checking next happening (time 15.985)
+
+Checking next happening (time 15.985)
+Deleting (pointing satellite4 planet5)
+
+Checking next happening (time 15.986)
+
+Checking next happening (time 15.986)
+Deleting (pointing satellite1 planet5)
+
+Checking next happening (time 16.185)
+
+Checking next happening (time 16.185)
+Plan failed because of unsatisfied precondition in:
+(calibrate satellite1 instrument2 groundstation0) - start
+
+Plan failed to execute
+
+Plan Repair Advice:
+
+(calibrate satellite1 instrument2 groundstation0) - start has an unsatisfied precondition at time 16.185
+Failed duration constraint: Set the duration to 1.2
+(Set (pointing satellite1 groundstation0) to true)
+
+
+Failed plans:
+ plan_val.txt 

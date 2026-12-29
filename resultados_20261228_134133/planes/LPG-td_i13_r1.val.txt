@@ -1,0 +1,1580 @@
+Type-checking turn_to
+...action passes type checking.
+Type-checking switch_on
+...action passes type checking.
+Type-checking switch_off
+...action passes type checking.
+Type-checking calibrate
+...action passes type checking.
+Type-checking take_image
+...action passes type checking.
+Checking plan: plan_val.txt
+Plan to validate:
+
+Plan size: 120
+0.0002:
+(turn_to satellite2 planet16 planet7) - start
+(turn_to satellite0 groundstation3 star19) - start
+(turn_to satellite4 star0 phenomenon5) - start
+(switch_on instrument7 satellite4) - start
+(turn_to satellite1 groundstation3 planet17) - start
+(switch_on instrument2 satellite1) - start
+(switch_on instrument3 satellite2) - start
+(switch_on instrument1 satellite0) - start
+ 
+2.0003:
+Invariant for (turn_to satellite2 planet16 planet7)
+Invariant for (turn_to satellite0 groundstation3 star19)
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (switch_on instrument7 satellite4)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (switch_on instrument2 satellite1)
+Invariant for (switch_on instrument3 satellite2)
+Invariant for (switch_on instrument1 satellite0)
+ 
+2.0003:
+(switch_on instrument7 satellite4) - end
+(switch_on instrument2 satellite1) - end
+(switch_on instrument3 satellite2) - end
+(switch_on instrument1 satellite0) - end
+ 
+5.0612:
+Invariant for (turn_to satellite2 planet16 planet7)
+Invariant for (turn_to satellite0 groundstation3 star19)
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+ 
+5.0612:
+(turn_to satellite2 planet16 planet7) - end
+ 
+5.0615:
+Invariant for (turn_to satellite0 groundstation3 star19)
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+ 
+5.0615:
+(turn_to satellite2 star1 planet16) - start
+ 
+9.3412:
+Invariant for (turn_to satellite0 groundstation3 star19)
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (turn_to satellite2 star1 planet16)
+ 
+9.3412:
+(turn_to satellite0 groundstation3 star19) - end
+ 
+9.3415:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (turn_to satellite2 star1 planet16)
+ 
+9.3415:
+(calibrate satellite0 instrument1 groundstation3) - start
+ 
+9.342:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (turn_to satellite2 star1 planet16)
+Invariant for (calibrate satellite0 instrument1 groundstation3)
+ 
+9.342:
+(turn_to satellite0 phenomenon27 groundstation3) - start
+ 
+12.2955:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (turn_to satellite2 star1 planet16)
+Invariant for (calibrate satellite0 instrument1 groundstation3)
+Invariant for (turn_to satellite0 phenomenon27 groundstation3)
+ 
+12.2955:
+(turn_to satellite2 star1 planet16) - end
+ 
+12.2958:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (calibrate satellite0 instrument1 groundstation3)
+Invariant for (turn_to satellite0 phenomenon27 groundstation3)
+ 
+12.2958:
+(calibrate satellite2 instrument3 star1) - start
+ 
+12.2963:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (calibrate satellite0 instrument1 groundstation3)
+Invariant for (turn_to satellite0 phenomenon27 groundstation3)
+Invariant for (calibrate satellite2 instrument3 star1)
+ 
+12.2963:
+(turn_to satellite2 planet7 star1) - start
+ 
+44.942:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (calibrate satellite0 instrument1 groundstation3)
+Invariant for (turn_to satellite0 phenomenon27 groundstation3)
+Invariant for (calibrate satellite2 instrument3 star1)
+Invariant for (turn_to satellite2 planet7 star1)
+ 
+44.942:
+(turn_to satellite0 phenomenon27 groundstation3) - end
+ 
+47.2415:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (calibrate satellite0 instrument1 groundstation3)
+Invariant for (calibrate satellite2 instrument3 star1)
+Invariant for (turn_to satellite2 planet7 star1)
+ 
+47.2415:
+(calibrate satellite0 instrument1 groundstation3) - end
+ 
+47.2418:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (calibrate satellite2 instrument3 star1)
+Invariant for (turn_to satellite2 planet7 star1)
+ 
+47.2418:
+(take_image satellite0 phenomenon27 instrument1 thermograph1) - start
+ 
+50.5763:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (calibrate satellite2 instrument3 star1)
+Invariant for (turn_to satellite2 planet7 star1)
+Invariant for (take_image satellite0 phenomenon27 instrument1 thermograph1)
+ 
+50.5763:
+(turn_to satellite2 planet7 star1) - end
+ 
+51.1403:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 groundstation3 planet17)
+Invariant for (calibrate satellite2 instrument3 star1)
+Invariant for (take_image satellite0 phenomenon27 instrument1 thermograph1)
+ 
+51.1403:
+(turn_to satellite1 groundstation3 planet17) - end
+ 
+51.1405:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (calibrate satellite2 instrument3 star1)
+Invariant for (take_image satellite0 phenomenon27 instrument1 thermograph1)
+ 
+51.1405:
+(calibrate satellite1 instrument2 groundstation3) - start
+ 
+51.141:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (calibrate satellite2 instrument3 star1)
+Invariant for (take_image satellite0 phenomenon27 instrument1 thermograph1)
+Invariant for (calibrate satellite1 instrument2 groundstation3)
+ 
+51.141:
+(turn_to satellite1 planet17 groundstation3) - start
+ 
+54.2418:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (calibrate satellite2 instrument3 star1)
+Invariant for (take_image satellite0 phenomenon27 instrument1 thermograph1)
+Invariant for (calibrate satellite1 instrument2 groundstation3)
+Invariant for (turn_to satellite1 planet17 groundstation3)
+ 
+54.2418:
+(take_image satellite0 phenomenon27 instrument1 thermograph1) - end
+ 
+54.2423:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (calibrate satellite2 instrument3 star1)
+Invariant for (calibrate satellite1 instrument2 groundstation3)
+Invariant for (turn_to satellite1 planet17 groundstation3)
+ 
+54.2423:
+(turn_to satellite0 planet10 phenomenon27) - start
+ 
+65.7405:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (calibrate satellite2 instrument3 star1)
+Invariant for (calibrate satellite1 instrument2 groundstation3)
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (turn_to satellite0 planet10 phenomenon27)
+ 
+65.7405:
+(calibrate satellite1 instrument2 groundstation3) - end
+ 
+69.7958:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (calibrate satellite2 instrument3 star1)
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (turn_to satellite0 planet10 phenomenon27)
+ 
+69.7958:
+(calibrate satellite2 instrument3 star1) - end
+ 
+69.796:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (turn_to satellite0 planet10 phenomenon27)
+ 
+69.796:
+(take_image satellite2 planet7 instrument3 image3) - start
+ 
+73.7203:
+Invariant for (turn_to satellite4 star0 phenomenon5)
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (turn_to satellite0 planet10 phenomenon27)
+Invariant for (take_image satellite2 planet7 instrument3 image3)
+ 
+73.7203:
+(turn_to satellite4 star0 phenomenon5) - end
+ 
+73.7205:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (turn_to satellite0 planet10 phenomenon27)
+Invariant for (take_image satellite2 planet7 instrument3 image3)
+ 
+73.7205:
+(calibrate satellite4 instrument7 star0) - start
+ 
+73.721:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (turn_to satellite0 planet10 phenomenon27)
+Invariant for (take_image satellite2 planet7 instrument3 image3)
+Invariant for (calibrate satellite4 instrument7 star0)
+ 
+73.721:
+(turn_to satellite4 star26 star0) - start
+ 
+74.1223:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (turn_to satellite0 planet10 phenomenon27)
+Invariant for (take_image satellite2 planet7 instrument3 image3)
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+ 
+74.1223:
+(turn_to satellite0 planet10 phenomenon27) - end
+ 
+74.1225:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (take_image satellite2 planet7 instrument3 image3)
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+ 
+74.1225:
+(take_image satellite0 planet10 instrument1 thermograph1) - start
+ 
+76.796:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (take_image satellite2 planet7 instrument3 image3)
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (take_image satellite0 planet10 instrument1 thermograph1)
+ 
+76.796:
+(take_image satellite2 planet7 instrument3 image3) - end
+ 
+76.7965:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (take_image satellite0 planet10 instrument1 thermograph1)
+ 
+76.7965:
+(turn_to satellite2 star22 planet7) - start
+ 
+81.1225:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (take_image satellite0 planet10 instrument1 thermograph1)
+Invariant for (turn_to satellite2 star22 planet7)
+ 
+81.1225:
+(take_image satellite0 planet10 instrument1 thermograph1) - end
+ 
+81.123:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+ 
+81.123:
+(turn_to satellite0 planet23 planet10) - start
+ 
+90.117:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (turn_to satellite0 planet23 planet10)
+ 
+90.117:
+(turn_to satellite0 planet23 planet10) - end
+ 
+90.1173:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+ 
+90.1173:
+(take_image satellite0 planet23 instrument1 thermograph1) - start
+ 
+97.1173:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (take_image satellite0 planet23 instrument1 thermograph1)
+ 
+97.1173:
+(take_image satellite0 planet23 instrument1 thermograph1) - end
+ 
+97.1178:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+ 
+97.1178:
+(turn_to satellite0 planet13 planet23) - start
+ 
+102.281:
+Invariant for (turn_to satellite1 planet17 groundstation3)
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (turn_to satellite0 planet13 planet23)
+ 
+102.281:
+(turn_to satellite1 planet17 groundstation3) - end
+ 
+102.2813:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (turn_to satellite0 planet13 planet23)
+ 
+102.2813:
+(take_image satellite1 planet17 instrument2 image4) - start
+ 
+109.2813:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (turn_to satellite0 planet13 planet23)
+Invariant for (take_image satellite1 planet17 instrument2 image4)
+ 
+109.2813:
+(take_image satellite1 planet17 instrument2 image4) - end
+ 
+109.2818:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (turn_to satellite0 planet13 planet23)
+ 
+109.2818:
+(turn_to satellite1 planet6 planet17) - start
+ 
+112.9578:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (turn_to satellite0 planet13 planet23)
+Invariant for (turn_to satellite1 planet6 planet17)
+ 
+112.9578:
+(turn_to satellite0 planet13 planet23) - end
+ 
+112.958:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (turn_to satellite1 planet6 planet17)
+ 
+112.958:
+(take_image satellite0 planet13 instrument1 thermograph1) - start
+ 
+114.351:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite4 star26 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (turn_to satellite1 planet6 planet17)
+Invariant for (take_image satellite0 planet13 instrument1 thermograph1)
+ 
+114.351:
+(turn_to satellite4 star26 star0) - end
+ 
+119.958:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (turn_to satellite1 planet6 planet17)
+Invariant for (take_image satellite0 planet13 instrument1 thermograph1)
+ 
+119.958:
+(take_image satellite0 planet13 instrument1 thermograph1) - end
+ 
+119.9585:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (turn_to satellite1 planet6 planet17)
+ 
+119.9585:
+(turn_to satellite0 planet25 planet13) - start
+ 
+136.8865:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite2 star22 planet7)
+Invariant for (turn_to satellite1 planet6 planet17)
+Invariant for (turn_to satellite0 planet25 planet13)
+ 
+136.8865:
+(turn_to satellite2 star22 planet7) - end
+ 
+136.8867:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite1 planet6 planet17)
+Invariant for (turn_to satellite0 planet25 planet13)
+ 
+136.8867:
+(take_image satellite2 star22 instrument3 image4) - start
+ 
+143.8867:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite1 planet6 planet17)
+Invariant for (turn_to satellite0 planet25 planet13)
+Invariant for (take_image satellite2 star22 instrument3 image4)
+ 
+143.8867:
+(take_image satellite2 star22 instrument3 image4) - end
+ 
+143.8872:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite1 planet6 planet17)
+Invariant for (turn_to satellite0 planet25 planet13)
+ 
+143.8872:
+(turn_to satellite2 phenomenon12 star22) - start
+ 
+157.3205:
+Invariant for (calibrate satellite4 instrument7 star0)
+Invariant for (turn_to satellite1 planet6 planet17)
+Invariant for (turn_to satellite0 planet25 planet13)
+Invariant for (turn_to satellite2 phenomenon12 star22)
+ 
+157.3205:
+(calibrate satellite4 instrument7 star0) - end
+ 
+157.3207:
+Invariant for (turn_to satellite1 planet6 planet17)
+Invariant for (turn_to satellite0 planet25 planet13)
+Invariant for (turn_to satellite2 phenomenon12 star22)
+ 
+157.3207:
+(take_image satellite4 star26 instrument7 thermograph0) - start
+ 
+164.3207:
+Invariant for (turn_to satellite1 planet6 planet17)
+Invariant for (turn_to satellite0 planet25 planet13)
+Invariant for (turn_to satellite2 phenomenon12 star22)
+Invariant for (take_image satellite4 star26 instrument7 thermograph0)
+ 
+164.3207:
+(take_image satellite4 star26 instrument7 thermograph0) - end
+ 
+164.3212:
+Invariant for (turn_to satellite1 planet6 planet17)
+Invariant for (turn_to satellite0 planet25 planet13)
+Invariant for (turn_to satellite2 phenomenon12 star22)
+ 
+164.3212:
+(turn_to satellite4 planet28 star26) - start
+ 
+187.8118:
+Invariant for (turn_to satellite1 planet6 planet17)
+Invariant for (turn_to satellite0 planet25 planet13)
+Invariant for (turn_to satellite2 phenomenon12 star22)
+Invariant for (turn_to satellite4 planet28 star26)
+ 
+187.8118:
+(turn_to satellite1 planet6 planet17) - end
+ 
+187.812:
+Invariant for (turn_to satellite0 planet25 planet13)
+Invariant for (turn_to satellite2 phenomenon12 star22)
+Invariant for (turn_to satellite4 planet28 star26)
+ 
+187.812:
+(take_image satellite1 planet6 instrument2 image4) - start
+ 
+194.812:
+Invariant for (turn_to satellite0 planet25 planet13)
+Invariant for (turn_to satellite2 phenomenon12 star22)
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (take_image satellite1 planet6 instrument2 image4)
+ 
+194.812:
+(take_image satellite1 planet6 instrument2 image4) - end
+ 
+194.8125:
+Invariant for (turn_to satellite0 planet25 planet13)
+Invariant for (turn_to satellite2 phenomenon12 star22)
+Invariant for (turn_to satellite4 planet28 star26)
+ 
+194.8125:
+(turn_to satellite1 phenomenon5 planet6) - start
+ 
+195.0947:
+Invariant for (turn_to satellite0 planet25 planet13)
+Invariant for (turn_to satellite2 phenomenon12 star22)
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (turn_to satellite1 phenomenon5 planet6)
+ 
+195.0947:
+(turn_to satellite1 phenomenon5 planet6) - end
+ 
+201.4385:
+Invariant for (turn_to satellite0 planet25 planet13)
+Invariant for (turn_to satellite2 phenomenon12 star22)
+Invariant for (turn_to satellite4 planet28 star26)
+ 
+201.4385:
+(turn_to satellite0 planet25 planet13) - end
+ 
+201.4388:
+Invariant for (turn_to satellite2 phenomenon12 star22)
+Invariant for (turn_to satellite4 planet28 star26)
+ 
+201.4388:
+(take_image satellite0 planet25 instrument1 thermograph1) - start
+ 
+208.4388:
+Invariant for (turn_to satellite2 phenomenon12 star22)
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (take_image satellite0 planet25 instrument1 thermograph1)
+ 
+208.4388:
+(take_image satellite0 planet25 instrument1 thermograph1) - end
+ 
+208.4393:
+Invariant for (turn_to satellite2 phenomenon12 star22)
+Invariant for (turn_to satellite4 planet28 star26)
+ 
+208.4393:
+(turn_to satellite0 phenomenon5 planet25) - start
+ 
+219.6772:
+Invariant for (turn_to satellite2 phenomenon12 star22)
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+ 
+219.6772:
+(turn_to satellite2 phenomenon12 star22) - end
+ 
+219.6775:
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+ 
+219.6775:
+(take_image satellite2 phenomenon12 instrument3 image3) - start
+ 
+226.6775:
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+Invariant for (take_image satellite2 phenomenon12 instrument3 image3)
+ 
+226.6775:
+(take_image satellite2 phenomenon12 instrument3 image3) - end
+ 
+226.678:
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+ 
+226.678:
+(turn_to satellite2 star14 phenomenon12) - start
+ 
+232.463:
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+Invariant for (turn_to satellite2 star14 phenomenon12)
+ 
+232.463:
+(turn_to satellite2 star14 phenomenon12) - end
+ 
+232.4632:
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+ 
+232.4632:
+(take_image satellite2 star14 instrument3 image3) - start
+ 
+239.4632:
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+Invariant for (take_image satellite2 star14 instrument3 image3)
+ 
+239.4632:
+(take_image satellite2 star14 instrument3 image3) - end
+ 
+239.4637:
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+ 
+239.4637:
+(turn_to satellite2 phenomenon18 star14) - start
+ 
+248.2412:
+Invariant for (turn_to satellite4 planet28 star26)
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+Invariant for (turn_to satellite2 phenomenon18 star14)
+ 
+248.2412:
+(turn_to satellite4 planet28 star26) - end
+ 
+248.2415:
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+Invariant for (turn_to satellite2 phenomenon18 star14)
+ 
+248.2415:
+(take_image satellite4 planet28 instrument7 thermograph2) - start
+ 
+255.2415:
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+Invariant for (turn_to satellite2 phenomenon18 star14)
+Invariant for (take_image satellite4 planet28 instrument7 thermograph2)
+ 
+255.2415:
+(take_image satellite4 planet28 instrument7 thermograph2) - end
+ 
+255.242:
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+Invariant for (turn_to satellite2 phenomenon18 star14)
+ 
+255.242:
+(turn_to satellite4 planet29 planet28) - start
+ 
+257.2693:
+Invariant for (turn_to satellite0 phenomenon5 planet25)
+Invariant for (turn_to satellite2 phenomenon18 star14)
+Invariant for (turn_to satellite4 planet29 planet28)
+ 
+257.2693:
+(turn_to satellite0 phenomenon5 planet25) - end
+ 
+257.2695:
+Invariant for (turn_to satellite2 phenomenon18 star14)
+Invariant for (turn_to satellite4 planet29 planet28)
+ 
+257.2695:
+(take_image satellite0 phenomenon5 instrument1 thermograph1) - start
+ 
+264.2695:
+Invariant for (turn_to satellite2 phenomenon18 star14)
+Invariant for (turn_to satellite4 planet29 planet28)
+Invariant for (take_image satellite0 phenomenon5 instrument1 thermograph1)
+ 
+264.2695:
+(take_image satellite0 phenomenon5 instrument1 thermograph1) - end
+ 
+264.27:
+Invariant for (turn_to satellite2 phenomenon18 star14)
+Invariant for (turn_to satellite4 planet29 planet28)
+ 
+264.27:
+(turn_to satellite0 planet15 phenomenon5) - start
+ 
+268.2037:
+Invariant for (turn_to satellite2 phenomenon18 star14)
+Invariant for (turn_to satellite4 planet29 planet28)
+Invariant for (turn_to satellite0 planet15 phenomenon5)
+ 
+268.2037:
+(turn_to satellite2 phenomenon18 star14) - end
+ 
+268.2039:
+Invariant for (turn_to satellite4 planet29 planet28)
+Invariant for (turn_to satellite0 planet15 phenomenon5)
+ 
+268.2039:
+(take_image satellite2 phenomenon18 instrument3 image3) - start
+ 
+275.2039:
+Invariant for (turn_to satellite4 planet29 planet28)
+Invariant for (turn_to satellite0 planet15 phenomenon5)
+Invariant for (take_image satellite2 phenomenon18 instrument3 image3)
+ 
+275.2039:
+(take_image satellite2 phenomenon18 instrument3 image3) - end
+ 
+275.2044:
+Invariant for (turn_to satellite4 planet29 planet28)
+Invariant for (turn_to satellite0 planet15 phenomenon5)
+ 
+275.2044:
+(turn_to satellite2 planet29 phenomenon18) - start
+ 
+280.692:
+Invariant for (turn_to satellite4 planet29 planet28)
+Invariant for (turn_to satellite0 planet15 phenomenon5)
+Invariant for (turn_to satellite2 planet29 phenomenon18)
+ 
+280.692:
+(turn_to satellite4 planet29 planet28) - end
+ 
+280.6922:
+Invariant for (turn_to satellite0 planet15 phenomenon5)
+Invariant for (turn_to satellite2 planet29 phenomenon18)
+ 
+280.6922:
+(take_image satellite4 planet29 instrument7 thermograph0) - start
+ 
+282.0984:
+Invariant for (turn_to satellite0 planet15 phenomenon5)
+Invariant for (turn_to satellite2 planet29 phenomenon18)
+Invariant for (take_image satellite4 planet29 instrument7 thermograph0)
+ 
+282.0984:
+(turn_to satellite2 planet29 phenomenon18) - end
+ 
+282.0987:
+Invariant for (turn_to satellite0 planet15 phenomenon5)
+Invariant for (take_image satellite4 planet29 instrument7 thermograph0)
+ 
+282.0987:
+(turn_to satellite2 planet8 planet29) - start
+ 
+287.6922:
+Invariant for (turn_to satellite0 planet15 phenomenon5)
+Invariant for (take_image satellite4 planet29 instrument7 thermograph0)
+Invariant for (turn_to satellite2 planet8 planet29)
+ 
+287.6922:
+(take_image satellite4 planet29 instrument7 thermograph0) - end
+ 
+287.6927:
+Invariant for (turn_to satellite0 planet15 phenomenon5)
+Invariant for (turn_to satellite2 planet8 planet29)
+ 
+287.6927:
+(turn_to satellite4 star19 planet29) - start
+ 
+313.68:
+Invariant for (turn_to satellite0 planet15 phenomenon5)
+Invariant for (turn_to satellite2 planet8 planet29)
+Invariant for (turn_to satellite4 star19 planet29)
+ 
+313.68:
+(turn_to satellite0 planet15 phenomenon5) - end
+ 
+313.6802:
+Invariant for (turn_to satellite2 planet8 planet29)
+Invariant for (turn_to satellite4 star19 planet29)
+ 
+313.6802:
+(turn_to satellite0 star21 planet15) - start
+ 
+315.8987:
+Invariant for (turn_to satellite2 planet8 planet29)
+Invariant for (turn_to satellite4 star19 planet29)
+Invariant for (turn_to satellite0 star21 planet15)
+ 
+315.8987:
+(turn_to satellite2 planet8 planet29) - end
+ 
+315.8989:
+Invariant for (turn_to satellite4 star19 planet29)
+Invariant for (turn_to satellite0 star21 planet15)
+ 
+315.8989:
+(take_image satellite2 planet8 instrument3 image3) - start
+ 
+322.8989:
+Invariant for (turn_to satellite4 star19 planet29)
+Invariant for (turn_to satellite0 star21 planet15)
+Invariant for (take_image satellite2 planet8 instrument3 image3)
+ 
+322.8989:
+(take_image satellite2 planet8 instrument3 image3) - end
+ 
+322.8994:
+Invariant for (turn_to satellite4 star19 planet29)
+Invariant for (turn_to satellite0 star21 planet15)
+ 
+322.8994:
+(turn_to satellite2 planet16 planet8) - start
+ 
+326.1984:
+Invariant for (turn_to satellite4 star19 planet29)
+Invariant for (turn_to satellite0 star21 planet15)
+Invariant for (turn_to satellite2 planet16 planet8)
+ 
+326.1984:
+(turn_to satellite2 planet16 planet8) - end
+ 
+326.1987:
+Invariant for (turn_to satellite4 star19 planet29)
+Invariant for (turn_to satellite0 star21 planet15)
+ 
+326.1987:
+(take_image satellite2 planet16 instrument3 image3) - start
+ 
+333.1987:
+Invariant for (turn_to satellite4 star19 planet29)
+Invariant for (turn_to satellite0 star21 planet15)
+Invariant for (take_image satellite2 planet16 instrument3 image3)
+ 
+333.1987:
+(take_image satellite2 planet16 instrument3 image3) - end
+ 
+333.1992:
+Invariant for (turn_to satellite4 star19 planet29)
+Invariant for (turn_to satellite0 star21 planet15)
+ 
+333.1992:
+(turn_to satellite2 planet11 planet16) - start
+ 
+359.6992:
+Invariant for (turn_to satellite4 star19 planet29)
+Invariant for (turn_to satellite0 star21 planet15)
+Invariant for (turn_to satellite2 planet11 planet16)
+ 
+359.6992:
+(turn_to satellite2 planet11 planet16) - end
+ 
+362.9102:
+Invariant for (turn_to satellite4 star19 planet29)
+Invariant for (turn_to satellite0 star21 planet15)
+ 
+362.9102:
+(turn_to satellite0 star21 planet15) - end
+ 
+362.9105:
+Invariant for (turn_to satellite4 star19 planet29)
+ 
+362.9105:
+(take_image satellite0 star21 instrument1 thermograph1) - start
+ 
+369.9105:
+Invariant for (turn_to satellite4 star19 planet29)
+Invariant for (take_image satellite0 star21 instrument1 thermograph1)
+ 
+369.9105:
+(take_image satellite0 star21 instrument1 thermograph1) - end
+ 
+381.2727:
+Invariant for (turn_to satellite4 star19 planet29)
+ 
+381.2727:
+(turn_to satellite4 star19 planet29) - end
+ 
+381.2729:
+(take_image satellite4 star19 instrument7 thermograph0) - start
+ 
+388.2729:
+Invariant for (take_image satellite4 star19 instrument7 thermograph0)
+ 
+388.2729:
+(take_image satellite4 star19 instrument7 thermograph0) - end
+ 
+388.2734:
+(turn_to satellite4 planet24 star19) - start
+ 
+430.9634:
+Invariant for (turn_to satellite4 planet24 star19)
+ 
+430.9634:
+(turn_to satellite4 planet24 star19) - end
+ 
+430.9637:
+(take_image satellite4 planet24 instrument7 thermograph2) - start
+ 
+437.9637:
+Invariant for (take_image satellite4 planet24 instrument7 thermograph2)
+ 
+437.9637:
+(take_image satellite4 planet24 instrument7 thermograph2) - end
+ 
+437.9642:
+(turn_to satellite4 planet9 planet24) - start
+ 
+453.9342:
+Invariant for (turn_to satellite4 planet9 planet24)
+ 
+453.9342:
+(turn_to satellite4 planet9 planet24) - end
+ 
+453.9344:
+(take_image satellite4 planet9 instrument7 thermograph0) - start
+ 
+460.9344:
+Invariant for (take_image satellite4 planet9 instrument7 thermograph0)
+ 
+460.9344:
+(take_image satellite4 planet9 instrument7 thermograph0) - end
+ 
+460.9349:
+(turn_to satellite4 planet15 planet9) - start
+ 
+549.9749:
+Invariant for (turn_to satellite4 planet15 planet9)
+ 
+549.9749:
+(turn_to satellite4 planet15 planet9) - end
+ 
+549.9752:
+(take_image satellite4 planet15 instrument7 thermograph0) - start
+ 
+556.9752:
+Invariant for (take_image satellite4 planet15 instrument7 thermograph0)
+ 
+556.9752:
+(take_image satellite4 planet15 instrument7 thermograph0) - end
+ 
+556.9756:
+(turn_to satellite4 planet11 planet15) - start
+ 
+569.0056:
+Invariant for (turn_to satellite4 planet11 planet15)
+ 
+569.0056:
+(turn_to satellite4 planet11 planet15) - end
+ 
+569.0059:
+(take_image satellite4 planet11 instrument7 thermograph2) - start
+ 
+576.0059:
+Invariant for (take_image satellite4 planet11 instrument7 thermograph2)
+ 
+576.0059:
+(take_image satellite4 planet11 instrument7 thermograph2) - end
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 0.0002)
+Deleting (pointing satellite2 planet7)
+Deleting (pointing satellite0 star19)
+Deleting (pointing satellite4 phenomenon5)
+Deleting (calibrated instrument7)
+Deleting (power_avail satellite4)
+Deleting (pointing satellite1 planet17)
+Deleting (calibrated instrument2)
+Deleting (power_avail satellite1)
+Deleting (calibrated instrument3)
+Deleting (power_avail satellite2)
+Deleting (calibrated instrument1)
+Deleting (power_avail satellite0)
+
+Checking next happening (time 2.0003)
+
+Checking next happening (time 2.0003)
+Adding (power_on instrument7)
+Adding (power_on instrument2)
+Adding (power_on instrument3)
+Adding (power_on instrument1)
+
+Checking next happening (time 5.0612)
+
+Checking next happening (time 5.0612)
+Adding (pointing satellite2 planet16)
+
+Checking next happening (time 5.0615)
+
+Checking next happening (time 5.0615)
+Deleting (pointing satellite2 planet16)
+
+Checking next happening (time 9.3412)
+
+Checking next happening (time 9.3412)
+Adding (pointing satellite0 groundstation3)
+
+Checking next happening (time 9.3415)
+
+Checking next happening (time 9.3415)
+
+Checking next happening (time 9.342)
+
+Checking next happening (time 9.342)
+Deleting (pointing satellite0 groundstation3)
+
+Checking next happening (time 12.2955)
+
+Checking next happening (time 12.2955)
+Adding (pointing satellite2 star1)
+
+Checking next happening (time 12.2958)
+
+Checking next happening (time 12.2958)
+
+Checking next happening (time 12.2963)
+
+Checking next happening (time 12.2963)
+Deleting (pointing satellite2 star1)
+
+Checking next happening (time 44.942)
+
+Checking next happening (time 44.942)
+Adding (pointing satellite0 phenomenon27)
+
+Checking next happening (time 47.2415)
+
+Checking next happening (time 47.2415)
+Adding (calibrated instrument1)
+
+Checking next happening (time 47.2418)
+
+Checking next happening (time 47.2418)
+Updating (data_capacity satellite0) (1000) by 91 decrease
+
+Checking next happening (time 50.5763)
+
+Checking next happening (time 50.5763)
+Adding (pointing satellite2 planet7)
+
+Checking next happening (time 51.1403)
+
+Checking next happening (time 51.1403)
+Adding (pointing satellite1 groundstation3)
+
+Checking next happening (time 51.1405)
+
+Checking next happening (time 51.1405)
+
+Checking next happening (time 51.141)
+
+Checking next happening (time 51.141)
+Deleting (pointing satellite1 groundstation3)
+
+Checking next happening (time 54.2418)
+
+Checking next happening (time 54.2418)
+Adding (have_image phenomenon27 thermograph1)
+Updating (data-stored) (0) by 91 increase
+
+Checking next happening (time 54.2423)
+
+Checking next happening (time 54.2423)
+Deleting (pointing satellite0 phenomenon27)
+
+Checking next happening (time 65.7405)
+
+Checking next happening (time 65.7405)
+Adding (calibrated instrument2)
+
+Checking next happening (time 69.7958)
+
+Checking next happening (time 69.7958)
+Adding (calibrated instrument3)
+
+Checking next happening (time 69.796)
+
+Checking next happening (time 69.796)
+Updating (data_capacity satellite2) (1000) by 20 decrease
+
+Checking next happening (time 73.7203)
+
+Checking next happening (time 73.7203)
+Adding (pointing satellite4 star0)
+
+Checking next happening (time 73.7205)
+
+Checking next happening (time 73.7205)
+
+Checking next happening (time 73.721)
+
+Checking next happening (time 73.721)
+Deleting (pointing satellite4 star0)
+
+Checking next happening (time 74.1223)
+
+Checking next happening (time 74.1223)
+Adding (pointing satellite0 planet10)
+
+Checking next happening (time 74.1225)
+
+Checking next happening (time 74.1225)
+Updating (data_capacity satellite0) (909) by 58 decrease
+
+Checking next happening (time 76.796)
+
+Checking next happening (time 76.796)
+Adding (have_image planet7 image3)
+Updating (data-stored) (91) by 20 increase
+
+Checking next happening (time 76.7965)
+
+Checking next happening (time 76.7965)
+Deleting (pointing satellite2 planet7)
+
+Checking next happening (time 81.1225)
+
+Checking next happening (time 81.1225)
+Adding (have_image planet10 thermograph1)
+Updating (data-stored) (111) by 58 increase
+
+Checking next happening (time 81.123)
+
+Checking next happening (time 81.123)
+Deleting (pointing satellite0 planet10)
+
+Checking next happening (time 90.117)
+
+Checking next happening (time 90.117)
+Adding (pointing satellite0 planet23)
+
+Checking next happening (time 90.1173)
+
+Checking next happening (time 90.1173)
+Updating (data_capacity satellite0) (851) by 80 decrease
+
+Checking next happening (time 97.1173)
+
+Checking next happening (time 97.1173)
+Adding (have_image planet23 thermograph1)
+Updating (data-stored) (169) by 80 increase
+
+Checking next happening (time 97.1178)
+
+Checking next happening (time 97.1178)
+Deleting (pointing satellite0 planet23)
+
+Checking next happening (time 102.281)
+
+Checking next happening (time 102.281)
+Adding (pointing satellite1 planet17)
+
+Checking next happening (time 102.2813)
+
+Checking next happening (time 102.2813)
+Updating (data_capacity satellite1) (1000) by 27 decrease
+
+Checking next happening (time 109.2813)
+
+Checking next happening (time 109.2813)
+Adding (have_image planet17 image4)
+Updating (data-stored) (249) by 27 increase
+
+Checking next happening (time 109.2818)
+
+Checking next happening (time 109.2818)
+Deleting (pointing satellite1 planet17)
+
+Checking next happening (time 112.9578)
+
+Checking next happening (time 112.9578)
+Adding (pointing satellite0 planet13)
+
+Checking next happening (time 112.958)
+
+Checking next happening (time 112.958)
+Updating (data_capacity satellite0) (771) by 14 decrease
+
+Checking next happening (time 114.351)
+
+Checking next happening (time 114.351)
+Adding (pointing satellite4 star26)
+
+Checking next happening (time 119.958)
+
+Checking next happening (time 119.958)
+Adding (have_image planet13 thermograph1)
+Updating (data-stored) (276) by 14 increase
+
+Checking next happening (time 119.9585)
+
+Checking next happening (time 119.9585)
+Deleting (pointing satellite0 planet13)
+
+Checking next happening (time 136.8865)
+
+Checking next happening (time 136.8865)
+Adding (pointing satellite2 star22)
+
+Checking next happening (time 136.8867)
+
+Checking next happening (time 136.8867)
+Updating (data_capacity satellite2) (980) by 85 decrease
+
+Checking next happening (time 143.8867)
+
+Checking next happening (time 143.8867)
+Adding (have_image star22 image4)
+Updating (data-stored) (290) by 85 increase
+
+Checking next happening (time 143.8872)
+
+Checking next happening (time 143.8872)
+Deleting (pointing satellite2 star22)
+
+Checking next happening (time 157.3205)
+
+Checking next happening (time 157.3205)
+Adding (calibrated instrument7)
+
+Checking next happening (time 157.3207)
+
+Checking next happening (time 157.3207)
+Updating (data_capacity satellite4) (1000) by 54 decrease
+
+Checking next happening (time 164.3207)
+
+Checking next happening (time 164.3207)
+Adding (have_image star26 thermograph0)
+Updating (data-stored) (375) by 54 increase
+
+Checking next happening (time 164.3212)
+
+Checking next happening (time 164.3212)
+Deleting (pointing satellite4 star26)
+
+Checking next happening (time 187.8118)
+
+Checking next happening (time 187.8118)
+Adding (pointing satellite1 planet6)
+
+Checking next happening (time 187.812)
+
+Checking next happening (time 187.812)
+Updating (data_capacity satellite1) (973) by 35 decrease
+
+Checking next happening (time 194.812)
+
+Checking next happening (time 194.812)
+Adding (have_image planet6 image4)
+Updating (data-stored) (429) by 35 increase
+
+Checking next happening (time 194.8125)
+
+Checking next happening (time 194.8125)
+Deleting (pointing satellite1 planet6)
+
+Checking next happening (time 195.0947)
+
+Checking next happening (time 195.0947)
+Adding (pointing satellite1 phenomenon5)
+
+Checking next happening (time 201.4385)
+
+Checking next happening (time 201.4385)
+Adding (pointing satellite0 planet25)
+
+Checking next happening (time 201.4388)
+
+Checking next happening (time 201.4388)
+Updating (data_capacity satellite0) (757) by 7 decrease
+
+Checking next happening (time 208.4388)
+
+Checking next happening (time 208.4388)
+Adding (have_image planet25 thermograph1)
+Updating (data-stored) (464) by 7 increase
+
+Checking next happening (time 208.4393)
+
+Checking next happening (time 208.4393)
+Deleting (pointing satellite0 planet25)
+
+Checking next happening (time 219.6772)
+
+Checking next happening (time 219.6772)
+Adding (pointing satellite2 phenomenon12)
+
+Checking next happening (time 219.6775)
+
+Checking next happening (time 219.6775)
+Updating (data_capacity satellite2) (895) by 62 decrease
+
+Checking next happening (time 226.6775)
+
+Checking next happening (time 226.6775)
+Adding (have_image phenomenon12 image3)
+Updating (data-stored) (471) by 62 increase
+
+Checking next happening (time 226.678)
+
+Checking next happening (time 226.678)
+Deleting (pointing satellite2 phenomenon12)
+
+Checking next happening (time 232.463)
+
+Checking next happening (time 232.463)
+Adding (pointing satellite2 star14)
+
+Checking next happening (time 232.4632)
+
+Checking next happening (time 232.4632)
+Updating (data_capacity satellite2) (833) by 9 decrease
+
+Checking next happening (time 239.4632)
+
+Checking next happening (time 239.4632)
+Adding (have_image star14 image3)
+Updating (data-stored) (533) by 9 increase
+
+Checking next happening (time 239.4637)
+
+Checking next happening (time 239.4637)
+Deleting (pointing satellite2 star14)
+
+Checking next happening (time 248.2412)
+
+Checking next happening (time 248.2412)
+Adding (pointing satellite4 planet28)
+
+Checking next happening (time 248.2415)
+
+Checking next happening (time 248.2415)
+Updating (data_capacity satellite4) (946) by 27 decrease
+
+Checking next happening (time 255.2415)
+
+Checking next happening (time 255.2415)
+Adding (have_image planet28 thermograph2)
+Updating (data-stored) (542) by 27 increase
+
+Checking next happening (time 255.242)
+
+Checking next happening (time 255.242)
+Deleting (pointing satellite4 planet28)
+
+Checking next happening (time 257.2693)
+
+Checking next happening (time 257.2693)
+Adding (pointing satellite0 phenomenon5)
+
+Checking next happening (time 257.2695)
+
+Checking next happening (time 257.2695)
+Updating (data_capacity satellite0) (750) by 92 decrease
+
+Checking next happening (time 264.2695)
+
+Checking next happening (time 264.2695)
+Adding (have_image phenomenon5 thermograph1)
+Updating (data-stored) (569) by 92 increase
+
+Checking next happening (time 264.27)
+
+Checking next happening (time 264.27)
+Deleting (pointing satellite0 phenomenon5)
+
+Checking next happening (time 268.2037)
+
+Checking next happening (time 268.2037)
+Adding (pointing satellite2 phenomenon18)
+
+Checking next happening (time 268.2039)
+
+Checking next happening (time 268.2039)
+Updating (data_capacity satellite2) (824) by 88 decrease
+
+Checking next happening (time 275.2039)
+
+Checking next happening (time 275.2039)
+Adding (have_image phenomenon18 image3)
+Updating (data-stored) (661) by 88 increase
+
+Checking next happening (time 275.2044)
+
+Checking next happening (time 275.2044)
+Deleting (pointing satellite2 phenomenon18)
+
+Checking next happening (time 280.692)
+
+Checking next happening (time 280.692)
+Adding (pointing satellite4 planet29)
+
+Checking next happening (time 280.6922)
+
+Checking next happening (time 280.6922)
+Updating (data_capacity satellite4) (919) by 97 decrease
+
+Checking next happening (time 282.0984)
+
+Checking next happening (time 282.0984)
+Adding (pointing satellite2 planet29)
+
+Checking next happening (time 282.0987)
+
+Checking next happening (time 282.0987)
+Deleting (pointing satellite2 planet29)
+
+Checking next happening (time 287.6922)
+
+Checking next happening (time 287.6922)
+Adding (have_image planet29 thermograph0)
+Updating (data-stored) (749) by 97 increase
+
+Checking next happening (time 287.6927)
+
+Checking next happening (time 287.6927)
+Deleting (pointing satellite4 planet29)
+
+Checking next happening (time 313.68)
+
+Checking next happening (time 313.68)
+Adding (pointing satellite0 planet15)
+
+Checking next happening (time 313.6802)
+
+Checking next happening (time 313.6802)
+Deleting (pointing satellite0 planet15)
+
+Checking next happening (time 315.8987)
+
+Checking next happening (time 315.8987)
+Adding (pointing satellite2 planet8)
+
+Checking next happening (time 315.8989)
+
+Checking next happening (time 315.8989)
+Updating (data_capacity satellite2) (736) by 65 decrease
+
+Checking next happening (time 322.8989)
+
+Checking next happening (time 322.8989)
+Adding (have_image planet8 image3)
+Updating (data-stored) (846) by 65 increase
+
+Checking next happening (time 322.8994)
+
+Checking next happening (time 322.8994)
+Deleting (pointing satellite2 planet8)
+
+Checking next happening (time 326.1984)
+
+Checking next happening (time 326.1984)
+Adding (pointing satellite2 planet16)
+
+Checking next happening (time 326.1987)
+
+Checking next happening (time 326.1987)
+Updating (data_capacity satellite2) (671) by 85 decrease
+
+Checking next happening (time 333.1987)
+
+Checking next happening (time 333.1987)
+Adding (have_image planet16 image3)
+Updating (data-stored) (911) by 85 increase
+
+Checking next happening (time 333.1992)
+
+Checking next happening (time 333.1992)
+Deleting (pointing satellite2 planet16)
+
+Checking next happening (time 359.6992)
+
+Checking next happening (time 359.6992)
+Adding (pointing satellite2 planet11)
+
+Checking next happening (time 362.9102)
+
+Checking next happening (time 362.9102)
+Adding (pointing satellite0 star21)
+
+Checking next happening (time 362.9105)
+
+Checking next happening (time 362.9105)
+Updating (data_capacity satellite0) (658) by 94 decrease
+
+Checking next happening (time 369.9105)
+
+Checking next happening (time 369.9105)
+Adding (have_image star21 thermograph1)
+Updating (data-stored) (996) by 94 increase
+
+Checking next happening (time 381.2727)
+
+Checking next happening (time 381.2727)
+Adding (pointing satellite4 star19)
+
+Checking next happening (time 381.2729)
+Updating (data_capacity satellite4) (822) by 12 decrease
+
+Checking next happening (time 388.2729)
+
+Checking next happening (time 388.2729)
+Adding (have_image star19 thermograph0)
+Updating (data-stored) (1090) by 12 increase
+
+Checking next happening (time 388.2734)
+Deleting (pointing satellite4 star19)
+
+Checking next happening (time 430.9634)
+
+Checking next happening (time 430.9634)
+Adding (pointing satellite4 planet24)
+
+Checking next happening (time 430.9637)
+Updating (data_capacity satellite4) (810) by 11 decrease
+
+Checking next happening (time 437.9637)
+
+Checking next happening (time 437.9637)
+Adding (have_image planet24 thermograph2)
+Updating (data-stored) (1102) by 11 increase
+
+Checking next happening (time 437.9642)
+Deleting (pointing satellite4 planet24)
+
+Checking next happening (time 453.9342)
+
+Checking next happening (time 453.9342)
+Adding (pointing satellite4 planet9)
+
+Checking next happening (time 453.9344)
+Updating (data_capacity satellite4) (799) by 32 decrease
+
+Checking next happening (time 460.9344)
+
+Checking next happening (time 460.9344)
+Adding (have_image planet9 thermograph0)
+Updating (data-stored) (1113) by 32 increase
+
+Checking next happening (time 460.9349)
+Deleting (pointing satellite4 planet9)
+
+Checking next happening (time 549.9749)
+
+Checking next happening (time 549.9749)
+Adding (pointing satellite4 planet15)
+
+Checking next happening (time 549.9752)
+Updating (data_capacity satellite4) (767) by 18 decrease
+
+Checking next happening (time 556.9752)
+
+Checking next happening (time 556.9752)
+Adding (have_image planet15 thermograph0)
+Updating (data-stored) (1145) by 18 increase
+
+Checking next happening (time 556.9756)
+Deleting (pointing satellite4 planet15)
+
+Checking next happening (time 569.0056)
+
+Checking next happening (time 569.0056)
+Adding (pointing satellite4 planet11)
+
+Checking next happening (time 569.0059)
+Updating (data_capacity satellite4) (749) by 88 decrease
+
+Checking next happening (time 576.0059)
+
+Checking next happening (time 576.0059)
+Adding (have_image planet11 thermograph2)
+Updating (data-stored) (1163) by 88 increase
+Plan executed successfully - checking goal
+Plan valid
+Final value: 576.0059 
+
+Successful plans:
+Value: 576.0059
+ plan_val.txt 576.0059 
+

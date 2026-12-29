@@ -1,0 +1,201 @@
+Type-checking turn_to
+...action passes type checking.
+Type-checking switch_on
+...action passes type checking.
+Type-checking switch_off
+...action passes type checking.
+Type-checking calibrate
+...action passes type checking.
+Type-checking take_image
+...action passes type checking.
+Checking plan: plan_val.txt
+Plan to validate:
+
+Plan size: 19
+0.0003:
+(turn_to satellite0 groundstation2 phenomenon6) - start
+(switch_on instrument0 satellite0) - start
+ 
+2.0003:
+Invariant for (turn_to satellite0 groundstation2 phenomenon6)
+Invariant for (switch_on instrument0 satellite0)
+ 
+2.0003:
+(switch_on instrument0 satellite0) - end
+ 
+50.7303:
+Invariant for (turn_to satellite0 groundstation2 phenomenon6)
+ 
+50.7303:
+(turn_to satellite0 groundstation2 phenomenon6) - end
+ 
+50.7305:
+(calibrate satellite0 instrument0 groundstation2) - start
+ 
+50.731:
+Invariant for (calibrate satellite0 instrument0 groundstation2)
+ 
+50.731:
+(turn_to satellite0 groundstation1 groundstation2) - start
+ 
+56.6305:
+Invariant for (calibrate satellite0 instrument0 groundstation2)
+Invariant for (turn_to satellite0 groundstation1 groundstation2)
+ 
+56.6305:
+(calibrate satellite0 instrument0 groundstation2) - end
+ 
+118.771:
+Invariant for (turn_to satellite0 groundstation1 groundstation2)
+ 
+118.771:
+(turn_to satellite0 groundstation1 groundstation2) - end
+ 
+118.7712:
+(turn_to satellite0 phenomenon4 groundstation1) - start
+ 
+150.5612:
+Invariant for (turn_to satellite0 phenomenon4 groundstation1)
+ 
+150.5612:
+(turn_to satellite0 phenomenon4 groundstation1) - end
+ 
+150.5615:
+(take_image satellite0 phenomenon4 instrument0 thermograph0) - start
+ 
+157.5615:
+Invariant for (take_image satellite0 phenomenon4 instrument0 thermograph0)
+ 
+157.5615:
+(take_image satellite0 phenomenon4 instrument0 thermograph0) - end
+ 
+157.562:
+(turn_to satellite0 star5 phenomenon4) - start
+ 
+222.062:
+Invariant for (turn_to satellite0 star5 phenomenon4)
+ 
+222.062:
+(turn_to satellite0 star5 phenomenon4) - end
+ 
+222.0622:
+(take_image satellite0 star5 instrument0 thermograph0) - start
+ 
+229.0622:
+Invariant for (take_image satellite0 star5 instrument0 thermograph0)
+ 
+229.0622:
+(take_image satellite0 star5 instrument0 thermograph0) - end
+ 
+229.0627:
+(turn_to satellite0 phenomenon6 star5) - start
+ 
+258.3827:
+Invariant for (turn_to satellite0 phenomenon6 star5)
+ 
+258.3827:
+(turn_to satellite0 phenomenon6 star5) - end
+ 
+258.383:
+(take_image satellite0 phenomenon6 instrument0 thermograph0) - start
+ 
+265.383:
+Invariant for (take_image satellite0 phenomenon6 instrument0 thermograph0)
+ 
+265.383:
+(take_image satellite0 phenomenon6 instrument0 thermograph0) - end
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 0.0003)
+Deleting (pointing satellite0 phenomenon6)
+Deleting (calibrated instrument0)
+Deleting (power_avail satellite0)
+
+Checking next happening (time 2.0003)
+
+Checking next happening (time 2.0003)
+Adding (power_on instrument0)
+
+Checking next happening (time 50.7303)
+
+Checking next happening (time 50.7303)
+Adding (pointing satellite0 groundstation2)
+
+Checking next happening (time 50.7305)
+
+Checking next happening (time 50.731)
+
+Checking next happening (time 50.731)
+Deleting (pointing satellite0 groundstation2)
+
+Checking next happening (time 56.6305)
+
+Checking next happening (time 56.6305)
+Adding (calibrated instrument0)
+
+Checking next happening (time 118.771)
+
+Checking next happening (time 118.771)
+Adding (pointing satellite0 groundstation1)
+
+Checking next happening (time 118.7712)
+Deleting (pointing satellite0 groundstation1)
+
+Checking next happening (time 150.5612)
+
+Checking next happening (time 150.5612)
+Adding (pointing satellite0 phenomenon4)
+
+Checking next happening (time 150.5615)
+Updating (data_capacity satellite0) (1000) by 134 decrease
+
+Checking next happening (time 157.5615)
+
+Checking next happening (time 157.5615)
+Adding (have_image phenomenon4 thermograph0)
+Updating (data-stored) (0) by 134 increase
+
+Checking next happening (time 157.562)
+Deleting (pointing satellite0 phenomenon4)
+
+Checking next happening (time 222.062)
+
+Checking next happening (time 222.062)
+Adding (pointing satellite0 star5)
+
+Checking next happening (time 222.0622)
+Updating (data_capacity satellite0) (866) by 273 decrease
+
+Checking next happening (time 229.0622)
+
+Checking next happening (time 229.0622)
+Adding (have_image star5 thermograph0)
+Updating (data-stored) (134) by 273 increase
+
+Checking next happening (time 229.0627)
+Deleting (pointing satellite0 star5)
+
+Checking next happening (time 258.3827)
+
+Checking next happening (time 258.3827)
+Adding (pointing satellite0 phenomenon6)
+
+Checking next happening (time 258.383)
+Updating (data_capacity satellite0) (593) by 219 decrease
+
+Checking next happening (time 265.383)
+
+Checking next happening (time 265.383)
+Adding (have_image phenomenon6 thermograph0)
+Updating (data-stored) (407) by 219 increase
+Plan executed successfully - checking goal
+Plan valid
+Final value: 265.383 
+
+Successful plans:
+Value: 265.383
+ plan_val.txt 265.383 
+

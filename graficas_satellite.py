@@ -92,8 +92,8 @@ def barras(ax, instancias, columna, titulo, log=False):
         ax.set_yscale("log")
     ax.margins(y=0.22)
     ax.set_xlim(-0.6, len(instancias) - 0.4)
-    ax.set_xticks(x, [f"Inst. {i}\n{INSTANCIAS[i]['sat']} sat., "
-                      f"{INSTANCIAS[i]['img']} img." for i in instancias])
+    ax.set_xticks(x, [f"Inst. {i}\n{INSTANCIAS[i]['sat']} sat.\n"
+                  f"{INSTANCIAS[i]['img']} img." for i in instancias])
     ax.set_title(titulo)
     ax.grid(axis="x", visible=False)
 
@@ -142,7 +142,7 @@ def figura_pi2():
     fig, ejes = plt.subplots(1, 3, figsize=(7, 3.2), layout="constrained")
     barras(ejes[0], instancias, "makespan", "Makespan")
     barras(ejes[1], instancias, "makespan_img", "Makespan por imagen")
-    barras(ejes[2], instancias, "tiempo_s", "Tiempo de cómputo (s, log.)", log=True)
+    barras(ejes[2], instancias, "tiempo_s", "Tiempo (s, log.)", log=True)
     guardar(fig, "pi2_concurrencia")
 
 
@@ -159,7 +159,7 @@ def figura_pi3():
     ejes[0].set_xticks(range(2), PLANIFICADORES)
     ejes[0].grid(axis="x", visible=False)
     barras(ejes[1], [20], "makespan", "Makespan")
-    barras(ejes[2], [20], "longitud", "Longitud del plan (acciones)")
+    barras(ejes[2], [20], "longitud", "Longitud del plan")
     guardar(fig, "pi3_instancia20")
 
 

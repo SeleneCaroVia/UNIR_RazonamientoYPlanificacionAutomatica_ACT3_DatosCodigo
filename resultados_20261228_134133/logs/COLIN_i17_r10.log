@@ -1,0 +1,107 @@
+Number of literals: 485
+Constructing lookup tables: [10%] [20%] [30%] [40%] [50%] [60%] [70%] [80%] [90%] [100%]
+Post filtering unreachable actions:  [10%] [20%] [30%] [40%] [50%] [60%] [70%] [80%] [90%] [100%]
+No semaphore facts found, returning
+Have identified that bigger values of (data_capacity satellite0) are preferable
+Have identified that bigger values of (data_capacity satellite1) are preferable
+Have identified that bigger values of (data_capacity satellite2) are preferable
+Have identified that bigger values of (data_capacity satellite3) are preferable
+Have identified that bigger values of (data_capacity satellite4) are preferable
+Have identified that bigger values of (data_capacity satellite5) are preferable
+Have identified that bigger values of (data_capacity satellite6) are preferable
+Have identified that bigger values of (data_capacity satellite7) are preferable
+Have identified that bigger values of (data_capacity satellite8) are preferable
+Have identified that bigger values of (data_capacity satellite9) are preferable
+Have identified that bigger values of (data_capacity satellite10) are preferable
+Have identified that bigger values of (data_capacity satellite11) are preferable
+[01;34mNo analytic limits found, not considering limit effects of goal-only operators[00m
+Not looking for earlier-is-better time-dependent rewards: no goal limits
+98% of the ground temporal actions in this problem are compression-safe
+Initial heuristic = 82.000
+b (81.000 | 2.000)b (80.000 | 2.001)b (78.000 | 2.001)b (76.000 | 5.871)b (75.000 | 13.382)b (74.000 | 13.382)b (73.000 | 13.382)b (72.000 | 13.382)b (71.000 | 13.382)b (70.000 | 16.590)b (69.000 | 16.590)b (68.000 | 16.590)b (67.000 | 16.590)b (66.000 | 21.059)b (65.000 | 21.059)b (64.000 | 30.950)b (63.000 | 30.950)b (62.000 | 37.951)b (61.000 | 37.951)b (60.000 | 45.151)b (59.000 | 45.151)b (58.000 | 45.351)b (57.000 | 55.057)b (56.000 | 55.057)b (55.000 | 57.961)b (54.000 | 66.459)b (53.000 | 66.459)b (50.000 | 72.762)b (49.000 | 79.763)b (48.000 | 79.763)b (47.000 | 87.941)b (46.000 | 87.941)b (45.000 | 99.422)b (44.000 | 99.422)b (43.000 | 102.725)b (42.000 | 103.902)b (41.000 | 104.769)b (40.000 | 105.148)b (39.000 | 107.986)b (37.000 | 137.241)b (36.000 | 144.242)b (35.000 | 144.242)b (34.000 | 147.120)b (32.000 | 150.226)b (31.000 | 157.227)b (30.000 | 157.227)b (28.000 | 160.033)b (27.000 | 167.034)b (26.000 | 167.034)b (23.000 | 178.413)b (22.000 | 191.644)b (21.000 | 196.814)b (20.000 | 197.682)b (19.000 | 204.683)b (18.000 | 204.683)b (17.000 | 205.062)b (16.000 | 205.616)b (15.000 | 208.058)b (14.000 | 208.074)b (13.000 | 215.075)b (12.000 | 215.075)b (9.000 | 239.884)b (8.000 | 256.161)b (7.000 | 256.161)b (6.000 | 256.877)b (5.000 | 265.241)b (4.000 | 265.241)b (3.000 | 266.604)b (2.000 | 268.513)b (1.000 | 269.410);;;; Solution Found
+; States evaluated: 847
+; Cost: 275.164
+; Time 7.77
+0.000: (switch_on instrument9 satellite4)  [2.000]
+0.001: (switch_on instrument2 satellite1)  [2.000]
+0.002: (turn_to satellite4 star8 star22)  [1.908]
+1.911: (turn_to satellite4 star1 star8)  [3.960]
+5.872: (calibrate satellite4 instrument9 star1)  [7.510]
+5.873: (turn_to satellite3 planet12 star21)  [3.302]
+9.176: (turn_to satellite3 phenomenon17 planet12)  [1.176]
+9.177: (turn_to satellite8 star22 phenomenon23)  [1.362]
+10.540: (turn_to satellite8 planet13 star22)  [0.715]
+11.256: (turn_to satellite8 planet16 planet13)  [5.334]
+11.257: (turn_to satellite3 planet6 phenomenon17)  [5.169]
+11.258: (switch_on instrument16 satellite8)  [2.000]
+11.259: (switch_on instrument8 satellite3)  [2.000]
+11.260: (turn_to satellite4 planet5 star1)  [4.724]
+15.985: (turn_to satellite4 phenomenon20 planet5)  [5.074]
+15.986: (turn_to satellite1 groundstation0 planet5)  [0.199]
+16.185: (calibrate satellite1 instrument2 groundstation0)  [1.200]
+16.591: (turn_to satellite8 star1 planet16)  [1.258]
+17.850: (calibrate satellite8 instrument16 star1)  [13.100]
+17.851: (turn_to satellite3 star22 planet6)  [6.229]
+17.852: (turn_to satellite8 planet16 star1)  [1.258]
+30.951: (take_image satellite8 planet16 instrument16 infrared2)  [7.000]
+37.952: (turn_to satellite1 planet5 groundstation0)  [0.199]
+38.151: (take_image satellite1 planet5 instrument2 image0)  [7.000]
+45.152: (turn_to satellite1 groundstation0 planet5)  [0.199]
+45.153: (turn_to satellite8 phenomenon14 planet16)  [2.903]
+48.057: (take_image satellite8 phenomenon14 instrument16 infrared2)  [7.000]
+55.058: (turn_to satellite8 planet16 phenomenon14)  [2.903]
+55.059: (turn_to satellite1 groundstation4 groundstation0)  [0.045]
+55.106: (turn_to satellite1 star10 groundstation4)  [4.352]
+59.459: (take_image satellite1 star10 instrument2 thermograph1)  [7.000]
+66.460: (turn_to satellite1 planet12 star10)  [6.302]
+72.763: (take_image satellite1 planet12 instrument2 thermograph1)  [7.000]
+79.764: (turn_to satellite1 phenomenon17 planet12)  [1.176]
+80.941: (take_image satellite1 phenomenon17 instrument2 thermograph1)  [7.000]
+87.942: (turn_to satellite1 planet12 phenomenon17)  [1.176]
+89.119: (turn_to satellite1 star21 planet12)  [3.302]
+92.422: (take_image satellite1 star21 instrument2 thermograph1)  [7.000]
+99.423: (turn_to satellite1 planet12 star21)  [3.302]
+102.726: (turn_to satellite1 phenomenon17 planet12)  [1.176]
+103.903: (turn_to satellite1 star18 phenomenon17)  [0.867]
+104.770: (turn_to satellite1 phenomenon19 star18)  [0.378]
+105.149: (turn_to satellite1 star22 phenomenon19)  [2.837]
+105.150: (turn_to satellite3 star8 star22)  [1.908]
+107.059: (turn_to satellite3 groundstation4 star8)  [3.181]
+110.241: (calibrate satellite3 instrument8 groundstation4)  [27.000]
+110.242: (turn_to satellite3 planet7 groundstation4)  [2.877]
+137.242: (take_image satellite3 planet7 instrument8 image4)  [7.000]
+144.243: (turn_to satellite3 groundstation4 planet7)  [2.877]
+147.121: (turn_to satellite3 groundstation0 groundstation4)  [0.045]
+147.168: (turn_to satellite3 phenomenon15 groundstation0)  [3.058]
+150.227: (take_image satellite3 phenomenon15 instrument8 infrared2)  [7.000]
+157.228: (turn_to satellite3 star8 phenomenon15)  [0.896]
+158.125: (turn_to satellite3 star22 star8)  [1.908]
+160.034: (take_image satellite3 star22 instrument8 image4)  [7.000]
+167.035: (turn_to satellite3 phenomenon9 star22)  [2.188]
+169.224: (take_image satellite3 phenomenon9 instrument8 image4)  [7.000]
+176.225: (turn_to satellite3 star22 phenomenon9)  [2.188]
+178.414: (turn_to satellite3 planet6 star22)  [6.229]
+184.644: (take_image satellite3 planet6 instrument8 image4)  [7.000]
+191.645: (turn_to satellite3 phenomenon17 planet6)  [5.169]
+196.815: (turn_to satellite3 star18 phenomenon17)  [0.867]
+197.683: (take_image satellite3 star18 instrument8 image4)  [7.000]
+204.684: (turn_to satellite3 phenomenon19 star18)  [0.378]
+205.063: (turn_to satellite3 groundstation0 phenomenon19)  [0.553]
+205.617: (turn_to satellite3 groundstation2 groundstation0)  [2.441]
+208.059: (turn_to satellite3 planet11 groundstation2)  [0.015]
+208.075: (take_image satellite3 planet11 instrument8 image4)  [7.000]
+215.076: (turn_to satellite4 phenomenon24 phenomenon20)  [8.903]
+223.980: (take_image satellite4 phenomenon24 instrument9 infrared3)  [7.000]
+230.981: (turn_to satellite4 phenomenon20 phenomenon24)  [8.903]
+239.885: (turn_to satellite4 phenomenon15 phenomenon20)  [5.753]
+245.639: (turn_to satellite4 star8 phenomenon15)  [0.896]
+246.536: (turn_to satellite4 star22 star8)  [1.908]
+248.445: (turn_to satellite4 planet13 star22)  [0.715]
+249.161: (take_image satellite4 planet13 instrument9 infrared3)  [7.000]
+256.162: (turn_to satellite4 star22 planet13)  [0.715]
+256.878: (turn_to satellite4 phenomenon23 star22)  [1.362]
+258.241: (take_image satellite4 phenomenon23 instrument9 infrared3)  [7.000]
+265.242: (turn_to satellite4 star22 phenomenon23)  [1.362]
+266.605: (turn_to satellite4 star8 star22)  [1.908]
+268.514: (turn_to satellite4 phenomenon15 star8)  [0.896]
+269.411: (turn_to satellite4 phenomenon20 phenomenon15)  [5.753]

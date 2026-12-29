@@ -1,0 +1,63 @@
+
+
+NUMERIC_THREATS_MODE: 0
+
+; Command line: /home/selene/planners/up-lpg/up_lpg/lpg -o domain.pddl -f problem.pddl -n 1 -seed 2 -cputime 300   
+
+
+Parsing domain file:  domain 'SATELLITE' defined ... done.
+Parsing problem file:  problem 'STRIPS-SAT-X-1' defined ... done.
+
+
+
+Modality: Incremental Planner
+
+Number of actions             :      59
+Number of conditional actions :       0
+Number of facts               :      17
+
+
+Analyzing Planning Problem:
+	Temporal Planning Problem: YES
+	Numeric Planning Problem: YES
+	Problem with Timed Initial Literals: NO
+	Problem with Derived Predicates: NO
+
+Evaluation function weights:
+     Action duration 1.00; Action cost 0.00
+
+
+Computing mutex... done
+
+Preprocessing total time: 0.00 seconds
+
+Searching ('.' = every 50 search steps):
+ solution found: 
+ Recompute start times
+
+ first_solution_cpu_time: 0.01 
+
+Plan computed:
+   Time: (ACTION) [action Duration; action Cost]
+ 0.0000: (switch_on instrument0 satellite0) [D:2.00; C:0.10]
+ 0.0000: (turn_to satellite0 groundstation2 phenomenon6) [D:50.73; C:0.10]
+ 50.7300: (calibrate satellite0 instrument0 groundstation2) [D:5.90; C:0.10]
+ 50.7300: (turn_to satellite0 phenomenon6 groundstation2) [D:50.73; C:0.10]
+ 101.4600: (take_image satellite0 phenomenon6 instrument0 thermograph0) [D:7.00; C:0.10]
+ 108.4600: (turn_to satellite0 star5 phenomenon6) [D:29.32; C:0.10]
+ 137.7800: (take_image satellite0 star5 instrument0 thermograph0) [D:7.00; C:0.10]
+ 144.7800: (turn_to satellite0 phenomenon4 star5) [D:64.50; C:0.10]
+ 209.2800: (take_image satellite0 phenomenon4 instrument0 thermograph0) [D:7.00; C:0.10]
+
+
+
+METRIC_VALUE = 216.28
+Solution number: 1
+Total time:      0.01
+Search time:     0.01
+Actions:         9
+Duration:        216.280
+Plan quality:    216.280 
+Total Num Flips: 10
+     Plan file:       plan_problem.pddl_1.SOL
+

@@ -1,0 +1,123 @@
+
+
+NUMERIC_THREATS_MODE: 0
+
+; Command line: /home/selene/planners/up-lpg/up_lpg/lpg -o domain.pddl -f problem.pddl -n 1 -seed 6 -cputime 300   
+
+
+Parsing domain file:  domain 'SATELLITE' defined ... done.
+Parsing problem file:  problem 'STRIPS-SAT-X-1' defined ... done.
+
+
+
+Modality: Incremental Planner
+
+Number of actions             :    5067
+Number of conditional actions :       0
+Number of facts               :     323
+
+
+Analyzing Planning Problem:
+	Temporal Planning Problem: YES
+	Numeric Planning Problem: YES
+	Problem with Timed Initial Literals: NO
+	Problem with Derived Predicates: NO
+
+Evaluation function weights:
+     Action duration 1.00; Action cost 0.00
+
+
+Computing mutex... done
+
+Preprocessing total time: 0.02 seconds
+
+Searching ('.' = every 50 search steps):
+. solution found: 
+ Recompute start times
+
+ first_solution_cpu_time: 0.04 
+
+Plan computed:
+   Time: (ACTION) [action Duration; action Cost]
+ 0.0000: (turn_to satellite4 star0 phenomenon5) [D:73.72; C:0.10]
+ 0.0000: (switch_on instrument7 satellite4) [D:2.00; C:0.10]
+ 0.0000: (turn_to satellite1 phenomenon12 planet17) [D:60.07; C:0.10]
+ 0.0000: (switch_on instrument2 satellite1) [D:2.00; C:0.10]
+ 0.0000: (turn_to satellite2 groundstation3 planet7) [D:65.35; C:0.10]
+ 0.0000: (switch_on instrument4 satellite2) [D:2.00; C:0.10]
+ 0.0000: (turn_to satellite3 groundstation3 star4) [D:70.58; C:0.10]
+ 0.0000: (switch_on instrument5 satellite3) [D:2.00; C:0.10]
+ 60.0700: (turn_to satellite1 star21 phenomenon12) [D:71.52; C:0.10]
+ 65.3500: (calibrate satellite2 instrument4 groundstation3) [D:6.43; C:0.10]
+ 65.3500: (turn_to satellite2 planet7 groundstation3) [D:65.35; C:0.10]
+ 70.5800: (calibrate satellite3 instrument5 groundstation3) [D:69.70; C:0.10]
+ 70.5800: (turn_to satellite3 star21 groundstation3) [D:15.49; C:0.10]
+ 73.7200: (calibrate satellite4 instrument7 star0) [D:83.60; C:0.10]
+ 73.7200: (turn_to satellite4 planet24 star0) [D:14.00; C:0.10]
+ 130.7000: (take_image satellite2 planet7 instrument4 image3) [D:7.00; C:0.10]
+ 131.5900: (turn_to satellite1 groundstation3 star21) [D:15.49; C:0.10]
+ 137.7000: (turn_to satellite2 phenomenon18 planet7) [D:3.34; C:0.10]
+ 140.2800: (take_image satellite3 star21 instrument5 thermograph1) [D:7.00; C:0.10]
+ 141.0390: (take_image satellite2 phenomenon18 instrument4 image3) [D:7.00; C:0.10]
+ 147.0800: (calibrate satellite1 instrument2 groundstation3) [D:14.60; C:0.10]
+ 147.0800: (turn_to satellite1 planet17 groundstation3) [D:51.14; C:0.10]
+ 147.2800: (turn_to satellite3 phenomenon27 star21) [D:36.88; C:0.10]
+ 148.0390: (turn_to satellite2 phenomenon12 phenomenon18) [D:63.07; C:0.10]
+ 157.3200: (take_image satellite4 planet24 instrument7 thermograph2) [D:7.00; C:0.10]
+ 164.3200: (turn_to satellite4 planet28 planet24) [D:10.77; C:0.10]
+ 175.0900: (take_image satellite4 planet28 instrument7 thermograph2) [D:7.00; C:0.10]
+ 182.0900: (turn_to satellite4 star26 planet28) [D:83.92; C:0.10]
+ 184.1600: (take_image satellite3 phenomenon27 instrument5 thermograph1) [D:7.00; C:0.10]
+ 191.1600: (turn_to satellite3 planet23 phenomenon27) [D:9.11; C:0.10]
+ 198.2200: (take_image satellite1 planet17 instrument2 image4) [D:7.00; C:0.10]
+ 200.2710: (take_image satellite3 planet23 instrument5 thermograph1) [D:7.00; C:0.10]
+ 205.2200: (turn_to satellite1 planet6 planet17) [D:78.53; C:0.10]
+ 207.2710: (turn_to satellite3 planet13 planet23) [D:15.84; C:0.10]
+ 211.1090: (take_image satellite2 phenomenon12 instrument4 image3) [D:7.00; C:0.10]
+ 218.1090: (turn_to satellite2 planet8 phenomenon12) [D:11.46; C:0.10]
+ 223.1110: (take_image satellite3 planet13 instrument5 thermograph1) [D:7.00; C:0.10]
+ 229.5690: (take_image satellite2 planet8 instrument4 image3) [D:7.00; C:0.10]
+ 230.1110: (turn_to satellite3 phenomenon5 planet13) [D:18.16; C:0.10]
+ 236.5690: (turn_to satellite2 phenomenon27 planet8) [D:46.35; C:0.10]
+ 248.2710: (take_image satellite3 phenomenon5 instrument5 thermograph1) [D:7.00; C:0.10]
+ 255.2710: (turn_to satellite3 planet10 phenomenon5) [D:12.49; C:0.10]
+ 266.0100: (take_image satellite4 star26 instrument7 thermograph0) [D:7.00; C:0.10]
+ 267.7610: (take_image satellite3 planet10 instrument5 thermograph1) [D:7.00; C:0.10]
+ 273.0100: (turn_to satellite4 star19 star26) [D:15.01; C:0.10]
+ 274.7610: (turn_to satellite3 planet25 planet10) [D:69.93; C:0.10]
+ 282.9190: (turn_to satellite2 planet16 phenomenon27) [D:31.01; C:0.10]
+ 283.7500: (take_image satellite1 planet6 instrument2 image4) [D:7.00; C:0.10]
+ 288.0200: (take_image satellite4 star19 instrument7 thermograph0) [D:7.00; C:0.10]
+ 290.7500: (turn_to satellite1 star22 planet6) [D:60.10; C:0.10]
+ 295.0200: (turn_to satellite4 star14 star19) [D:13.63; C:0.10]
+ 308.6500: (turn_to satellite4 planet29 star14) [D:38.80; C:0.10]
+ 313.9290: (take_image satellite2 planet16 instrument4 image3) [D:7.00; C:0.10]
+ 320.9290: (turn_to satellite2 star14 planet16) [D:52.66; C:0.10]
+ 344.6910: (take_image satellite3 planet25 instrument5 thermograph1) [D:7.00; C:0.10]
+ 347.4500: (take_image satellite4 planet29 instrument7 thermograph0) [D:7.00; C:0.10]
+ 350.8500: (take_image satellite1 star22 instrument2 image4) [D:7.00; C:0.10]
+ 354.4500: (turn_to satellite4 planet28 planet29) [D:25.45; C:0.10]
+ 357.8500: (turn_to satellite1 phenomenon12 star22) [D:75.79; C:0.10]
+ 373.5890: (take_image satellite2 star14 instrument4 image3) [D:7.00; C:0.10]
+ 379.9000: (turn_to satellite4 planet15 planet28) [D:33.24; C:0.10]
+ 380.5890: (turn_to satellite2 groundstation3 star14) [D:43.57; C:0.10]
+ 413.1400: (take_image satellite4 planet15 instrument7 thermograph0) [D:7.00; C:0.10]
+ 420.1400: (turn_to satellite4 planet9 planet15) [D:89.04; C:0.10]
+ 424.1590: (turn_to satellite2 planet11 groundstation3) [D:55.50; C:0.10]
+ 433.6400: (turn_to satellite1 phenomenon5 phenomenon12) [D:39.62; C:0.10]
+ 509.1801: (take_image satellite4 planet9 instrument7 thermograph0) [D:7.00; C:0.10]
+ 516.1801: (turn_to satellite4 planet11 planet9) [D:0.45; C:0.10]
+ 516.6348: (take_image satellite4 planet11 instrument7 thermograph2) [D:7.00; C:0.10]
+
+
+
+METRIC_VALUE = 523.63
+Solution number: 1
+Total time:      0.04
+Search time:     0.02
+Actions:         69
+Duration:        523.635
+Plan quality:    523.635 
+Total Num Flips: 73
+     Plan file:       plan_problem.pddl_1.SOL
+

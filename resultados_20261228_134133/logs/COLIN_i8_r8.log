@@ -1,0 +1,52 @@
+Number of literals: 144
+Constructing lookup tables: [10%] [20%] [30%] [40%] [50%] [60%] [70%] [80%] [90%] [100%]
+Post filtering unreachable actions:  [10%] [20%] [30%] [40%] [50%] [60%] [70%] [80%] [90%] [100%]
+No semaphore facts found, returning
+Have identified that bigger values of (data_capacity satellite0) are preferable
+Have identified that bigger values of (data_capacity satellite1) are preferable
+Have identified that bigger values of (data_capacity satellite2) are preferable
+Have identified that bigger values of (data_capacity satellite3) are preferable
+[01;34mNo analytic limits found, not considering limit effects of goal-only operators[00m
+Not looking for earlier-is-better time-dependent rewards: no goal limits
+94% of the ground temporal actions in this problem are compression-safe
+Initial heuristic = 43.000
+b (42.000 | 2.000)b (41.000 | 13.921)b (40.000 | 14.900)b (39.000 | 16.343)b (36.000 | 30.264)b (35.000 | 30.264)b (34.000 | 34.179)b (33.000 | 41.180)b (32.000 | 48.101)b (31.000 | 48.101)b (30.000 | 61.202)b (29.000 | 61.202)b (28.000 | 65.022)b (27.000 | 65.022)b (26.000 | 67.860)b (25.000 | 68.839)b (24.000 | 75.840)b (23.000 | 75.840)b (22.000 | 79.437)b (21.000 | 86.438)b (20.000 | 86.438)b (19.000 | 87.931)b (18.000 | 94.932)b (17.000 | 94.932)b (16.000 | 103.494)b (15.000 | 103.494)b (14.000 | 105.055)b (13.000 | 114.477)b (12.000 | 114.477)b (11.000 | 116.898)b (10.000 | 120.428)b (9.000 | 127.792)b (8.000 | 127.792)b (7.000 | 128.155)b (5.000 | 139.906)b (4.000 | 146.907)b (3.000 | 146.907)b (2.000 | 160.938)b (1.000 | 167.939);;;; Solution Found
+; States evaluated: 145
+; Cost: 167.939
+; Time 0.23
+0.000: (switch_on instrument9 satellite3)  [2.000]
+0.001: (turn_to satellite3 star2 phenomenon5)  [13.920]
+13.922: (turn_to satellite3 phenomenon9 star2)  [0.978]
+13.923: (turn_to satellite0 star2 phenomenon14)  [2.420]
+16.344: (turn_to satellite0 phenomenon5 star2)  [13.920]
+16.345: (switch_on instrument1 satellite0)  [2.000]
+16.346: (turn_to satellite3 phenomenon12 phenomenon9)  [3.596]
+19.943: (turn_to satellite3 star4 phenomenon12)  [0.035]
+19.979: (calibrate satellite3 instrument9 star4)  [14.200]
+19.980: (turn_to satellite3 star6 star4)  [2.914]
+34.180: (take_image satellite3 star6 instrument9 thermograph1)  [7.000]
+34.181: (turn_to satellite0 star2 phenomenon5)  [13.920]
+48.102: (calibrate satellite0 instrument1 star2)  [13.100]
+48.103: (turn_to satellite3 phenomenon8 star6)  [9.918]
+58.022: (take_image satellite3 phenomenon8 instrument9 image0)  [7.000]
+65.023: (turn_to satellite3 star2 phenomenon8)  [2.837]
+67.861: (turn_to satellite3 phenomenon9 star2)  [0.978]
+68.840: (take_image satellite3 phenomenon9 instrument9 image0)  [7.000]
+75.841: (turn_to satellite3 phenomenon12 phenomenon9)  [3.596]
+79.438: (take_image satellite3 phenomenon12 instrument9 image0)  [7.000]
+86.439: (turn_to satellite3 phenomenon13 phenomenon12)  [1.492]
+87.932: (take_image satellite3 phenomenon13 instrument9 thermograph1)  [7.000]
+94.933: (turn_to satellite0 star10 star2)  [1.560]
+96.494: (take_image satellite0 star10 instrument1 spectrograph3)  [7.000]
+103.495: (turn_to satellite0 star2 star10)  [1.560]
+105.056: (turn_to satellite0 phenomenon14 star2)  [2.420]
+107.477: (take_image satellite0 phenomenon14 instrument1 thermograph2)  [7.000]
+114.478: (turn_to satellite0 star2 phenomenon14)  [2.420]
+116.899: (turn_to satellite0 star3 star2)  [3.529]
+120.429: (turn_to satellite0 star7 star3)  [0.362]
+120.792: (take_image satellite0 star7 instrument1 spectrograph3)  [7.000]
+127.793: (turn_to satellite0 star3 star7)  [0.362]
+128.156: (turn_to satellite0 phenomenon5 star3)  [11.750]
+139.907: (take_image satellite0 phenomenon5 instrument1 thermograph1)  [7.000]
+146.908: (turn_to satellite0 planet11 phenomenon5)  [14.030]
+160.939: (take_image satellite0 planet11 instrument1 thermograph2)  [7.000]

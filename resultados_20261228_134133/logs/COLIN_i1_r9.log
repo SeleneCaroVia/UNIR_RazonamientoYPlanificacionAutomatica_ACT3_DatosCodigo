@@ -1,0 +1,24 @@
+Number of literals: 17
+Constructing lookup tables: [10%] [20%] [30%] [40%] [50%] [60%] [70%] [80%] [90%] [100%]
+Post filtering unreachable actions:  [10%] [20%] [30%] [40%] [50%] [60%] [70%] [80%] [90%] [100%]
+No semaphore facts found, returning
+Have identified that bigger values of (data_capacity satellite0) are preferable
+[01;34mNo analytic limits found, not considering limit effects of goal-only operators[00m
+Not looking for earlier-is-better time-dependent rewards: no goal limits
+93% of the ground temporal actions in this problem are compression-safe
+Initial heuristic = 12.000
+b (11.000 | 2.000)b (10.000 | 47.731)b (9.000 | 81.562)b (8.000 | 88.563)b (7.000 | 88.563)b (6.000 | 90.662)b (5.000 | 97.663)b (4.000 | 97.663)b (3.000 | 112.414)b (2.000 | 122.595)b (1.000 | 129.596);;;; Solution Found
+; States evaluated: 17
+; Cost: 129.596
+; Time 0.00
+0.000: (switch_on instrument0 satellite0)  [2.000]
+0.001: (turn_to satellite0 phenomenon4 phenomenon6)  [2.098]
+2.100: (turn_to satellite0 groundstation2 phenomenon4)  [39.730]
+41.831: (calibrate satellite0 instrument0 groundstation2)  [5.900]
+41.832: (turn_to satellite0 phenomenon4 groundstation2)  [39.730]
+81.563: (take_image satellite0 phenomenon4 instrument0 thermograph0)  [7.000]
+88.564: (turn_to satellite0 phenomenon6 phenomenon4)  [2.098]
+90.663: (take_image satellite0 phenomenon6 instrument0 thermograph0)  [7.000]
+97.664: (turn_to satellite0 phenomenon3 phenomenon6)  [14.750]
+112.415: (turn_to satellite0 star5 phenomenon3)  [10.180]
+122.596: (take_image satellite0 star5 instrument0 thermograph0)  [7.000]

@@ -99,3 +99,53 @@ COLIN,20,7,,plan_encontrado,1,162.074,1553.6,0,869.124,171,invalido,precondicion
 COLIN,20,8,,plan_encontrado,1,175.338,1554.5,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
 COLIN,20,9,,plan_encontrado,1,192.977,1554.3,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
 COLIN,20,10,,plan_encontrado,1,209.965,1554.2,0,869.124,171,invalido,precondicion_no_satisfecha,(calibrate satellite3 instrument21 star2) - start has an unsatisfied precondition at time 739.102 Failed duration constraint: Set the duration to 78.1 (Set (pointing satellite3 star2) to true),,,0
+NextFLAP,1,1,,plan_encontrado,1,6.528,158.9,0,205.287,9,valido,,,205.287,626.0,1
+NextFLAP,1,2,,plan_encontrado,1,6.291,160.0,0,205.287,9,valido,,,205.287,626.0,1
+NextFLAP,1,3,,plan_encontrado,1,5.861,160.22,0,205.287,9,valido,,,205.287,626.0,1
+NextFLAP,1,4,,plan_encontrado,1,5.911,160.12,0,205.287,9,valido,,,205.287,626.0,1
+NextFLAP,1,5,,plan_encontrado,1,5.801,159.78,0,205.287,9,valido,,,205.287,626.0,1
+NextFLAP,1,6,,plan_encontrado,1,5.983,160.56,0,205.287,9,valido,,,205.287,626.0,1
+NextFLAP,1,7,,plan_encontrado,1,6.749,160.26,0,205.287,9,valido,,,205.287,626.0,1
+NextFLAP,1,8,,plan_encontrado,1,8.408,159.21,0,205.287,9,valido,,,205.287,626.0,1
+NextFLAP,1,9,,plan_encontrado,1,6.823,159.8,0,205.287,9,valido,,,205.287,626.0,1
+NextFLAP,1,10,,plan_encontrado,1,6.077,158.82,0,205.287,9,valido,,,205.287,626.0,1
+NextFLAP,8,1,,plan_encontrado,1,7.6,173.11,0,255.345,27,valido,,,255.345,1543.0,1
+NextFLAP,8,2,,plan_encontrado,1,7.491,173.04,0,255.345,27,valido,,,255.345,1543.0,1
+NextFLAP,8,3,,plan_encontrado,1,7.428,172.44,0,255.345,27,valido,,,255.345,1543.0,1
+NextFLAP,8,4,,plan_encontrado,1,7.591,172.46,0,255.345,27,valido,,,255.345,1543.0,1
+NextFLAP,8,5,,plan_encontrado,1,8.116,173.15,0,255.345,27,valido,,,255.345,1543.0,1
+NextFLAP,8,6,,plan_encontrado,1,7.683,173.3,0,255.345,27,valido,,,255.345,1543.0,1
+NextFLAP,8,7,,plan_encontrado,1,8.531,173.14,0,255.345,27,valido,,,255.345,1543.0,1
+NextFLAP,8,8,,plan_encontrado,1,7.444,171.94,0,255.345,27,valido,,,255.345,1543.0,1
+NextFLAP,8,9,,plan_encontrado,1,7.521,172.56,0,255.345,27,valido,,,255.345,1543.0,1
+NextFLAP,8,10,,plan_encontrado,1,7.405,173.13,0,255.345,27,valido,,,255.345,1543.0,1
+NextFLAP,13,1,,plan_encontrado,1,42.021,269.66,0,673.942,61,valido,,,673.942,1251.0,1
+NextFLAP,13,2,,plan_encontrado,1,41.83,270.21,0,673.942,61,valido,,,673.942,1251.0,1
+NextFLAP,13,3,,plan_encontrado,1,41.504,270.88,0,673.942,61,valido,,,673.942,1251.0,1
+NextFLAP,13,4,,plan_encontrado,1,42.546,269.91,0,673.942,61,valido,,,673.942,1251.0,1
+NextFLAP,13,5,,plan_encontrado,1,41.441,296.62,0,673.942,61,valido,,,673.942,1251.0,1
+NextFLAP,13,6,,plan_encontrado,1,44.822,295.49,0,673.942,61,valido,,,673.942,1251.0,1
+NextFLAP,13,7,,plan_encontrado,1,42.883,296.62,0,673.942,61,valido,,,673.942,1251.0,1
+NextFLAP,13,8,,plan_encontrado,1,41.814,270.19,0,673.942,61,valido,,,673.942,1251.0,1
+NextFLAP,13,9,,plan_encontrado,1,43.66,273.82,0,673.942,61,valido,,,673.942,1251.0,1
+NextFLAP,13,10,,plan_encontrado,1,46.734,272.28,0,673.942,61,valido,,,673.942,1251.0,1
+NextFLAP,17,1,,plan_encontrado,1,66.903,254.54,0,539.798,50,invalido,precondicion_no_satisfecha,(turn_to satellite4 planet11 phenomenon9) - start has an unsatisfied precondition at time 374.473 Failed duration constraint: Set the duration to 32.35,,,0
+NextFLAP,17,2,,plan_encontrado,1,64.738,254.09,0,539.798,50,invalido,precondicion_no_satisfecha,(turn_to satellite4 planet11 phenomenon9) - start has an unsatisfied precondition at time 374.473 Failed duration constraint: Set the duration to 32.35,,,0
+NextFLAP,17,3,,plan_encontrado,1,66.036,254.61,0,539.798,50,invalido,precondicion_no_satisfecha,(turn_to satellite4 planet11 phenomenon9) - start has an unsatisfied precondition at time 374.473 Failed duration constraint: Set the duration to 32.35,,,0
+NextFLAP,17,4,,plan_encontrado,1,69.323,254.54,0,539.798,50,invalido,precondicion_no_satisfecha,(turn_to satellite4 planet11 phenomenon9) - start has an unsatisfied precondition at time 374.473 Failed duration constraint: Set the duration to 32.35,,,0
+NextFLAP,17,5,,plan_encontrado,1,65.964,255.72,0,539.798,50,invalido,precondicion_no_satisfecha,(turn_to satellite4 planet11 phenomenon9) - start has an unsatisfied precondition at time 374.473 Failed duration constraint: Set the duration to 32.35,,,0
+NextFLAP,17,6,,plan_encontrado,1,63.687,254.66,0,539.798,50,invalido,precondicion_no_satisfecha,(turn_to satellite4 planet11 phenomenon9) - start has an unsatisfied precondition at time 374.473 Failed duration constraint: Set the duration to 32.35,,,0
+NextFLAP,17,7,,plan_encontrado,1,64.198,254.78,0,539.798,50,invalido,precondicion_no_satisfecha,(turn_to satellite4 planet11 phenomenon9) - start has an unsatisfied precondition at time 374.473 Failed duration constraint: Set the duration to 32.35,,,0
+NextFLAP,17,8,,plan_encontrado,1,64.46,255.52,0,539.798,50,invalido,precondicion_no_satisfecha,(turn_to satellite4 planet11 phenomenon9) - start has an unsatisfied precondition at time 374.473 Failed duration constraint: Set the duration to 32.35,,,0
+NextFLAP,17,9,,plan_encontrado,1,67.305,254.92,0,539.798,50,invalido,precondicion_no_satisfecha,(turn_to satellite4 planet11 phenomenon9) - start has an unsatisfied precondition at time 374.473 Failed duration constraint: Set the duration to 32.35,,,0
+NextFLAP,17,10,,plan_encontrado,1,65.082,255.01,0,539.798,50,invalido,precondicion_no_satisfecha,(turn_to satellite4 planet11 phenomenon9) - start has an unsatisfied precondition at time 374.473 Failed duration constraint: Set the duration to 32.35,,,0
+NextFLAP,20,1,,tiempo,0,300.026,618.63,-9,,,no_validado,no_hay_plan,,,,0
+NextFLAP,20,2,,tiempo,0,300.024,626.41,-9,,,no_validado,no_hay_plan,,,,0
+NextFLAP,20,3,,tiempo,0,300.023,636.38,-9,,,no_validado,no_hay_plan,,,,0
+NextFLAP,20,4,,tiempo,0,300.028,611.42,-9,,,no_validado,no_hay_plan,,,,0
+NextFLAP,20,5,,tiempo,0,300.029,640.33,-9,,,no_validado,no_hay_plan,,,,0
+NextFLAP,20,6,,tiempo,0,300.042,610.51,-9,,,no_validado,no_hay_plan,,,,0
+NextFLAP,20,7,,tiempo,0,300.036,596.44,-9,,,no_validado,no_hay_plan,,,,0
+NextFLAP,20,8,,tiempo,0,300.042,581.04,-9,,,no_validado,no_hay_plan,,,,0
+NextFLAP,20,9,,tiempo,0,300.059,582.73,-9,,,no_validado,no_hay_plan,,,,0
+NextFLAP,20,10,,tiempo,0,300.029,569.55,-9,,,no_validado,no_hay_plan,,,,0

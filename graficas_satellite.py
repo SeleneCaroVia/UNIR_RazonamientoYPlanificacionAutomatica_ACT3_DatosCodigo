@@ -21,9 +21,11 @@ INSTANCIAS = {
     17: {"sat": 12, "img": 17},
     20: {"sat": 5, "img": 40},
 }
-PLANIFICADORES = ["LPG-td", "COLIN"]
-COLOR = {"LPG-td": "#0072B2", "COLIN": "#D55E00"}
-MARCA = {"LPG-td": "o", "COLIN": "s"}
+PLANIFICADORES = ["LPG-td", "COLIN", "NextFLAP"]
+COLOR = {"LPG-td": "#0072B2", "COLIN": "#D55E00", "NextFLAP": "#009E73"}
+MARCA = {"LPG-td": "o", "COLIN": "s", "NextFLAP": "^"}
+LINEA = {"LPG-td": "-", "COLIN": "--", "NextFLAP": ":"}
+TAMANO = {"LPG-td": 9, "COLIN": 6, "NextFLAP": 5}
 
 plt.rcParams.update({"font.size": 9, "axes.grid": True, "grid.alpha": 0.3,
                      "axes.axisbelow": True})
@@ -54,13 +56,20 @@ def cobertura(planificador, instancias):
     return (datos.groupby("instancia")["resuelto"].mean() * 100).reindex(instancias)
 
 
+def motivo_sin_plan(planificador, instancia):
+    """Distingue el límite de tiempo de otros motivos sin plan válido."""
+    estados = df.loc[(df["planificador"] == planificador)
+                     & (df["instancia"] == instancia), "estado_planificador"]
+    return "tiempo agotado" if (estados == "tiempo").all() else "sin plan válido"
+
+
 def barras(ax, instancias, columna, titulo, log=False):
     """Barres agrupades: mediana amb l'interval mín.-màx."""
     x = np.arange(len(instancias))
-    ancho = 0.38
+    ancho = 0.8 / len(PLANIFICADORES)
     for i, p in enumerate(PLANIFICADORES):
         r = resumen(p, instancias, columna)
-        pos = x + (i - 0.5) * ancho
+        pos = x + (i - (len(PLANIFICADORES) - 1) / 2) * ancho
         error = [r["median"] - r["min"], r["max"] - r["median"]]
         ax.bar(pos, r["median"], ancho, yerr=error, capsize=3,
                color=COLOR[p], label=p)
@@ -71,26 +80,28 @@ def barras(ax, instancias, columna, titulo, log=False):
         ax.bar(pos, nv, ancho, color="white", edgecolor=COLOR[p], hatch="///")
         for xi, valor in zip(pos, nv):
             if not np.isnan(valor):
-                ax.annotate(f"{valor:.4g}\nno válido", (xi, valor),
+                ax.annotate(f"{valor:.4g} (no válido)", (xi, valor),
                             xytext=(0, 2), textcoords="offset points",
-                            ha="center", va="bottom", color=COLOR[p], fontsize=7)
-        for xi, valor, maximo in zip(pos, r["median"], r["max"]):
+                            ha="center", va="bottom", color=COLOR[p], fontsize=7,
+                            rotation=90)
+        for xi, inst, valor, maximo in zip(pos, instancias, r["median"], r["max"]):
             if np.isnan(valor) and np.isnan(nv.iloc[list(pos).index(xi)]):
-                ax.text(xi, 0.03, "sin plan válido", rotation=90, ha="center",
+                ax.text(xi, 0.03, motivo_sin_plan(p, inst), rotation=90, ha="center",
                         va="bottom", color=COLOR[p],
                         transform=ax.get_xaxis_transform())
             elif not np.isnan(valor):
                 ax.annotate(f"{valor:.4g}", (xi, maximo), xytext=(0, 2),
-                            textcoords="offset points", ha="center", va="bottom")
+                            textcoords="offset points", ha="center", va="bottom",
+                            fontsize=7, rotation=90)
         if p == "COLIN":
             for xi, inst, maximo in zip(pos, instancias, r["max"]):
                 if inst in CORREGIDOS:
-                    ax.annotate("*", (xi, maximo), xytext=(0, 11),
+                    ax.annotate("*", (xi, maximo), xytext=(0, 24),
                                 textcoords="offset points", ha="center",
                                 fontsize=13, color=COLOR[p])
     if log:
         ax.set_yscale("log")
-    ax.margins(y=0.22)
+    ax.margins(y=0.55)
     ax.set_xlim(-0.6, len(instancias) - 0.4)
     ax.set_xticks(x, [f"Inst. {i}\n{INSTANCIAS[i]['sat']} sat.\n"
                   f"{INSTANCIAS[i]['img']} img." for i in instancias])
@@ -103,7 +114,7 @@ def guardar(fig, nombre):
     nota = None
     if CORREGIDOS and nombre != "pi1_escalabilidad":
         nota = "* COLIN: plan válido tras separar las acciones (posprocesado)"
-    fig.legend(handles, labels, loc="outside lower center", ncol=2, frameon=False,
+    fig.legend(handles, labels, loc="outside lower center", ncol=len(PLANIFICADORES), frameon=False,
                title=nota, title_fontsize=8)
     for ext in ("pdf", "png"):
         fig.savefig(OUT / f"{nombre}.{ext}", dpi=200)
@@ -119,10 +130,9 @@ def figura_pi1():
         a.errorbar(imagenes, r["median"],
                    yerr=[r["median"] - r["min"], r["max"] - r["median"]],
                    color=COLOR[p], marker=MARCA[p], capsize=3, label=p)
-        # Línia discontínua per a COLIN perquè es vegin les dues si coincideixen
+        # Estils diferents perquè es vegin les línies si coincideixen
         b.plot(imagenes, cobertura(p, instancias), color=COLOR[p],
-               marker=MARCA[p], ls="-" if p == "LPG-td" else "--",
-               ms=8 if p == "LPG-td" else 5)
+               marker=MARCA[p], ls=LINEA[p], ms=TAMANO[p])
     a.set_yscale("log")
     a.set(title="Tiempo de cómputo", ylabel="Segundos (escala log.)")
     b.set(title="Cobertura", ylabel="% de ejecuciones resueltas", ylim=(0, 108))
@@ -148,7 +158,7 @@ def figura_pi2():
 
 def figura_pi3():
     fig, ejes = plt.subplots(1, 3, figsize=(7, 3.2), layout="constrained")
-    for p, x in zip(PLANIFICADORES, range(2)):
+    for p, x in zip(PLANIFICADORES, range(len(PLANIFICADORES))):
         c = cobertura(p, [20]).iloc[0]
         ejes[0].bar(x, c, color=COLOR[p], label=p)
         texto = f"{c:.0f} %"
@@ -156,7 +166,8 @@ def figura_pi3():
             texto += f"*\n(orig. {cobertura_original[p, 20]:.0f} %)"
         ejes[0].annotate(texto, (x, c), ha="center", va="bottom")
     ejes[0].set(title="Cobertura (%)", ylim=(0, 128))
-    ejes[0].set_xticks(range(2), PLANIFICADORES)
+    ejes[0].set_xticks(range(len(PLANIFICADORES)), PLANIFICADORES,
+                       rotation=45, ha="right")
     ejes[0].grid(axis="x", visible=False)
     barras(ejes[1], [20], "makespan", "Makespan")
     barras(ejes[2], [20], "longitud", "Longitud del plan")
